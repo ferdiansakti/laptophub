@@ -1,0 +1,67 @@
+{
+  "source_file": "inventory_sample.csv",
+  "source_rows": 10,
+  "clean_rows": 10,
+  "removed_duplicate_sku": 0,
+  "removed_invalid_rows": 0,
+  "total_products": 10,
+  "total_stock": 23,
+  "out_of_stock_products": 1,
+  "low_stock_products": 5,
+  "average_price": 7209700.0,
+  "inventory_value_estimate": 163938000,
+  "brand_distribution": [
+    {
+      "brand": "Acer",
+      "products": 2,
+      "total_stock": 5,
+      "average_price": 6974500.0
+    },
+    {
+      "brand": "Asus",
+      "products": 2,
+      "total_stock": 7,
+      "average_price": 8024500.0
+    },
+    {
+      "brand": "Lenovo",
+      "products": 2,
+      "total_stock": 6,
+      "average_price": 7124500.0
+    },
+    {
+      "brand": "Hp",
+      "products": 2,
+      "total_stock": 4,
+      "average_price": 6625000.0
+    },
+    {
+      "brand": "Apple",
+      "products": 1,
+      "total_stock": 1,
+      "average_price": 8750000.0
+    },
+    {
+      "brand": "Dell",
+      "products": 1,
+      "total_stock": 0,
+      "average_price": 5850000.0
+    }
+  ],
+  "condition_distribution": {
+    "Baru": 2,
+    "Bekas": 8
+  },
+  "price_distribution": {
+    "< Rp4 jt": 0,
+    "Rp4–6 jt": 1,
+    "Rp6–8 jt": 7,
+    "≥ Rp8 jt": 2
+  },
+  "data_quality_checks": {
+    "unique_sku": true,
+    "nonnegative_price": true,
+    "nonnegative_stock": true
+  },
+  "data_notice": "If source is inventory_sample.csv, all rows are synthetic demo data, not verified UMKM records."
+}

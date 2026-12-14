@@ -1,0 +1,787 @@
+brand_inventory,model,processor,ram_gb,storage_gb,gpu,units_sold
+Apple,MacBook Air M1,Apple M2,8.0,128.0,NVIDIA GeForce GTX 1650,7
+HP,EliteBook 840,AMD Ryzen 3 5300U,16.0,512.0,Intel Iris Xe,6
+Lenovo,IdeaPad Slim 3,Intel Core i5 Gen 11,16.0,1000.0,NVIDIA GeForce MX450,6
+Lenovo,ThinkPad E14,Apple M1,8.0,256.0,Intel Iris Xe,6
+Dell,Latitude 5420,AMD Ryzen 5 7530U,16.0,512.0,NVIDIA GeForce GTX 1650,6
+Lenovo,IdeaPad Slim 3,Intel Core i5 Gen 11,16.0,1000.0,NVIDIA GeForce GTX 1650,6
+Axioo,MyBook Hype 5,AMD Ryzen 7 5700U,16.0,512.0,NVIDIA GeForce MX450,5
+Dell,Vostro 14,AMD Ryzen 7 5700U,8.0,512.0,Integrated Graphics,5
+ASUS,TUF Gaming F15,AMD Ryzen 7 5700U,16.0,256.0,NVIDIA GeForce GTX 1650,5
+HP,Victus 15,Apple M1,4.0,128.0,NVIDIA GeForce MX450,5
+Acer,Swift 3,Intel Core i7 Gen 11,32.0,256.0,Intel Iris Xe,5
+MSI,Modern 14,Apple M1,16.0,512.0,Integrated Graphics,5
+Acer,Aspire 5,Intel Core i3 Gen 11,8.0,256.0,NVIDIA GeForce GTX 1650,5
+Acer,Swift 3,Intel Core i7 Gen 11,16.0,256.0,NVIDIA GeForce MX450,5
+Dell,G15,AMD Ryzen 7 5700U,8.0,256.0,Intel Iris Xe,5
+HP,ProBook 440,Intel Core i5 Gen 11,8.0,512.0,NVIDIA GeForce GTX 1650,5
+Acer,Aspire 5,Apple M1,16.0,1000.0,Intel Iris Xe,5
+ASUS,TUF Gaming F15,AMD Ryzen 5 7530U,8.0,256.0,Intel Iris Xe,5
+HP,EliteBook 840,Intel Core i5 Gen 12,8.0,256.0,Integrated Graphics,5
+Dell,Inspiron 14,AMD Ryzen 7 5700U,16.0,512.0,NVIDIA GeForce MX450,4
+HP,EliteBook 840,AMD Ryzen 7 5700U,16.0,512.0,Integrated Graphics,4
+Lenovo,ThinkPad T14,AMD Ryzen 3 5300U,16.0,512.0,Intel Iris Xe,4
+HP,EliteBook 840,Intel Core i7 Gen 11,4.0,128.0,Integrated Graphics,4
+Axioo,Slimbook 14,Apple M1,4.0,256.0,NVIDIA GeForce GTX 1650,4
+HP,EliteBook 840,AMD Ryzen 5 5500U,8.0,256.0,Intel Iris Xe,4
+Dell,Latitude 5420,Intel Core i5 Gen 11,16.0,512.0,Integrated Graphics,4
+Dell,Vostro 14,Apple M1,8.0,512.0,NVIDIA GeForce GTX 1650,4
+ASUS,TUF Gaming F15,AMD Ryzen 5 7530U,4.0,128.0,NVIDIA GeForce GTX 1650,4
+MSI,Modern 14,AMD Ryzen 3 5300U,8.0,256.0,Integrated Graphics,4
+HP,Pavilion 14,AMD Ryzen 5 7530U,8.0,512.0,NVIDIA GeForce GTX 1650,4
+Lenovo,ThinkPad T14,Apple M2,4.0,1000.0,Integrated Graphics,4
+ASUS,VivoBook 15,AMD Ryzen 5 5500U,8.0,512.0,Integrated Graphics,4
+HP,Victus 15,AMD Ryzen 5 5500U,8.0,1000.0,Intel Iris Xe,4
+HP,ProBook 440,Apple M2,16.0,1000.0,NVIDIA GeForce MX450,4
+HP,ProBook 440,Intel Core i3 Gen 11,8.0,256.0,Integrated Graphics,4
+ASUS,VivoBook 15,Intel Core i7 Gen 11,8.0,512.0,NVIDIA GeForce GTX 1650,4
+HP,Pavilion 14,Intel Core i7 Gen 11,16.0,512.0,Intel Iris Xe,4
+Apple,MacBook Air M1,Apple M1,16.0,256.0,Intel Iris Xe,4
+Acer,Aspire 5,AMD Ryzen 5 5500U,8.0,256.0,Integrated Graphics,4
+Huawei,MateBook D15,AMD Ryzen 3 5300U,16.0,512.0,Intel Iris Xe,4
+Acer,Aspire 5,AMD Ryzen 5 7530U,32.0,256.0,Integrated Graphics,4
+Huawei,MateBook D15,Intel Core i7 Gen 11,8.0,128.0,Intel Iris Xe,4
+Lenovo,IdeaPad Slim 3,Apple M1,4.0,512.0,NVIDIA GeForce GTX 1650,4
+ASUS,ZenBook 14,AMD Ryzen 5 7530U,8.0,128.0,Integrated Graphics,4
+ASUS,ZenBook 14,AMD Ryzen 5 5500U,4.0,256.0,NVIDIA GeForce GTX 1650,4
+ASUS,VivoBook 15,Apple M1,8.0,256.0,Intel Iris Xe,4
+Huawei,MateBook D15,Intel Core i7 Gen 11,8.0,512.0,Integrated Graphics,4
+ASUS,VivoBook 14,AMD Ryzen 5 7530U,8.0,1000.0,Intel Iris Xe,4
+ASUS,VivoBook 14,AMD Ryzen 5 5500U,8.0,512.0,NVIDIA GeForce GTX 1650,4
+Lenovo,IdeaPad Slim 3,AMD Ryzen 5 5500U,16.0,256.0,NVIDIA GeForce GTX 1650,4
+Acer,Nitro 5,AMD Ryzen 5 7530U,32.0,256.0,NVIDIA GeForce MX450,4
+Acer,Nitro 5,AMD Ryzen 7 5700U,16.0,512.0,NVIDIA GeForce MX450,4
+HP,Pavilion 14,Apple M2,4.0,512.0,Integrated Graphics,4
+ASUS,VivoBook 15,Apple M1,16.0,256.0,NVIDIA GeForce MX450,4
+HP,Pavilion 14,Intel Core i5 Gen 12,8.0,512.0,Integrated Graphics,4
+HP,Pavilion 14,Intel Core i5 Gen 11,16.0,256.0,NVIDIA GeForce GTX 1650,4
+Lenovo,ThinkPad E14,Intel Core i5 Gen 11,8.0,512.0,Intel Iris Xe,4
+Axioo,Slimbook 14,AMD Ryzen 5 5500U,16.0,512.0,Integrated Graphics,4
+Axioo,Slimbook 14,AMD Ryzen 5 7530U,8.0,256.0,Integrated Graphics,4
+ASUS,VivoBook 15,AMD Ryzen 5 7530U,8.0,128.0,NVIDIA GeForce GTX 1650,4
+MSI,GF63 Thin,Intel Core i5 Gen 11,16.0,256.0,NVIDIA GeForce GTX 1650,3
+Dell,Latitude 5420,Apple M1,4.0,256.0,NVIDIA GeForce MX450,3
+MSI,Modern 14,AMD Ryzen 5 5500U,8.0,256.0,NVIDIA GeForce GTX 1650,3
+ASUS,VivoBook 14,AMD Ryzen 3 5300U,8.0,256.0,Integrated Graphics,3
+ASUS,TUF Gaming F15,Apple M2,16.0,512.0,Intel Iris Xe,3
+MSI,Prestige 14,Intel Core i3 Gen 11,8.0,512.0,NVIDIA GeForce MX450,3
+ASUS,TUF Gaming F15,AMD Ryzen 3 5300U,16.0,256.0,Integrated Graphics,3
+MSI,GF63 Thin,Intel Core i5 Gen 11,8.0,256.0,Integrated Graphics,3
+Dell,Inspiron 14,AMD Ryzen 5 5500U,16.0,256.0,NVIDIA GeForce MX450,3
+HP,EliteBook 840,Intel Core i3 Gen 11,16.0,1000.0,Integrated Graphics,3
+Axioo,Slimbook 14,Intel Core i5 Gen 11,8.0,256.0,NVIDIA GeForce MX450,3
+Axioo,Slimbook 14,Apple M2,4.0,128.0,NVIDIA GeForce GTX 1650,3
+Axioo,Slimbook 14,Apple M1,8.0,512.0,NVIDIA GeForce MX450,3
+Dell,G15,Intel Core i5 Gen 11,32.0,1000.0,NVIDIA GeForce GTX 1650,3
+Dell,Inspiron 14,Apple M2,16.0,256.0,Intel Iris Xe,3
+Dell,Inspiron 14,Apple M2,8.0,512.0,Integrated Graphics,3
+ASUS,VivoBook 14,Apple M1,32.0,256.0,NVIDIA GeForce MX450,3
+MSI,GF63 Thin,AMD Ryzen 3 5300U,16.0,512.0,NVIDIA GeForce GTX 1650,3
+ASUS,VivoBook 14,AMD Ryzen 3 5300U,16.0,256.0,Intel Iris Xe,3
+ASUS,VivoBook 14,AMD Ryzen 3 5300U,8.0,512.0,Integrated Graphics,3
+ASUS,TUF Gaming F15,AMD Ryzen 3 5300U,32.0,512.0,NVIDIA GeForce MX450,3
+ASUS,TUF Gaming F15,AMD Ryzen 3 5300U,32.0,512.0,NVIDIA GeForce GTX 1650,3
+Dell,Vostro 14,Intel Core i7 Gen 11,8.0,128.0,Integrated Graphics,3
+Dell,G15,Intel Core i5 Gen 12,8.0,512.0,Integrated Graphics,3
+Lenovo,ThinkPad T14,Apple M1,16.0,512.0,NVIDIA GeForce GTX 1650,3
+Axioo,MyBook Hype 5,Intel Core i7 Gen 11,16.0,512.0,NVIDIA GeForce GTX 1650,3
+Axioo,Pongo 725,AMD Ryzen 3 5300U,8.0,512.0,NVIDIA GeForce MX450,3
+HP,Pavilion 14,Intel Core i5 Gen 11,4.0,1000.0,NVIDIA GeForce MX450,3
+Axioo,MyBook Hype 5,Intel Core i5 Gen 11,16.0,512.0,Integrated Graphics,3
+HP,Pavilion 14,Apple M2,16.0,512.0,Integrated Graphics,3
+Lenovo,ThinkPad E14,Intel Core i7 Gen 11,4.0,512.0,NVIDIA GeForce GTX 1650,3
+ASUS,VivoBook 15,Apple M2,32.0,1000.0,Integrated Graphics,3
+Lenovo,ThinkPad E14,Intel Core i5 Gen 12,4.0,256.0,NVIDIA GeForce MX450,3
+ASUS,VivoBook 15,AMD Ryzen 5 7530U,16.0,256.0,NVIDIA GeForce MX450,3
+Axioo,Slimbook 14,AMD Ryzen 7 5700U,16.0,256.0,NVIDIA GeForce GTX 1650,3
+HP,Pavilion 14,AMD Ryzen 7 5700U,8.0,512.0,NVIDIA GeForce MX450,3
+Axioo,Pongo 725,Intel Core i5 Gen 12,32.0,256.0,NVIDIA GeForce GTX 1650,3
+HP,Pavilion 14,Apple M1,16.0,1000.0,Intel Iris Xe,3
+Lenovo,ThinkPad T14,Apple M1,16.0,512.0,NVIDIA GeForce MX450,3
+Lenovo,ThinkPad T14,AMD Ryzen 7 5700U,16.0,256.0,Integrated Graphics,3
+HP,Pavilion 14,AMD Ryzen 3 5300U,8.0,1000.0,Integrated Graphics,3
+HP,Victus 15,Intel Core i5 Gen 12,16.0,512.0,Integrated Graphics,3
+HP,Victus 15,Intel Core i5 Gen 11,32.0,512.0,Integrated Graphics,3
+HP,Victus 15,Intel Core i3 Gen 11,8.0,256.0,NVIDIA GeForce GTX 1650,3
+HP,Victus 15,Apple M2,16.0,128.0,Intel Iris Xe,3
+Apple,MacBook Air M2,AMD Ryzen 7 5700U,32.0,512.0,Intel Iris Xe,3
+Apple,MacBook Air M1,Intel Core i7 Gen 11,16.0,256.0,Integrated Graphics,3
+HP,Victus 15,AMD Ryzen 5 5500U,16.0,512.0,NVIDIA GeForce GTX 1650,3
+Lenovo,ThinkPad E14,AMD Ryzen 7 5700U,16.0,512.0,NVIDIA GeForce MX450,3
+ASUS,ZenBook 14,AMD Ryzen 3 5300U,8.0,512.0,Intel Iris Xe,3
+Lenovo,ThinkBook 14,Intel Core i5 Gen 11,8.0,256.0,NVIDIA GeForce GTX 1650,3
+ASUS,ZenBook 14,AMD Ryzen 3 5300U,32.0,256.0,NVIDIA GeForce GTX 1650,3
+Apple,MacBook Air M2,Intel Core i3 Gen 11,16.0,1000.0,NVIDIA GeForce MX450,3
+Apple,MacBook Air M2,Intel Core i5 Gen 11,4.0,256.0,NVIDIA GeForce MX450,3
+Apple,MacBook Air M2,Intel Core i7 Gen 11,8.0,256.0,NVIDIA GeForce GTX 1650,3
+Apple,MacBook Air M2,Intel Core i7 Gen 11,8.0,512.0,NVIDIA GeForce MX450,3
+HP,Victus 15,AMD Ryzen 3 5300U,8.0,256.0,Intel Iris Xe,3
+Lenovo,ThinkPad E14,Apple M2,32.0,128.0,Intel Iris Xe,3
+HP,Pavilion 14,Intel Core i7 Gen 11,16.0,512.0,NVIDIA GeForce GTX 1650,3
+HP,Pavilion 14,Intel Core i5 Gen 12,8.0,512.0,Intel Iris Xe,3
+Axioo,MyBook Hype 5,Apple M1,8.0,512.0,Intel Iris Xe,3
+Lenovo,ThinkPad T14,Apple M2,16.0,512.0,Intel Iris Xe,3
+ASUS,VivoBook 14,Intel Core i5 Gen 12,32.0,512.0,NVIDIA GeForce GTX 1650,3
+Huawei,MateBook D14,Intel Core i5 Gen 12,16.0,256.0,NVIDIA GeForce GTX 1650,3
+Huawei,MateBook D14,AMD Ryzen 3 5300U,16.0,128.0,Intel Iris Xe,3
+Acer,TravelMate P2,AMD Ryzen 7 5700U,16.0,512.0,Integrated Graphics,3
+Acer,TravelMate P2,AMD Ryzen 7 5700U,16.0,256.0,NVIDIA GeForce GTX 1650,3
+ASUS,ZenBook 14,Intel Core i3 Gen 11,8.0,512.0,Intel Iris Xe,3
+Acer,Aspire 5,AMD Ryzen 5 5500U,16.0,512.0,NVIDIA GeForce MX450,3
+Apple,MacBook Air M1,Apple M2,16.0,512.0,Integrated Graphics,3
+Lenovo,ThinkBook 14,Apple M1,8.0,512.0,Integrated Graphics,3
+ASUS,ZenBook 14,Apple M2,8.0,128.0,NVIDIA GeForce GTX 1650,3
+Apple,MacBook Air M1,Apple M1,16.0,512.0,Integrated Graphics,3
+Lenovo,IdeaPad Slim 3,AMD Ryzen 5 7530U,16.0,1000.0,NVIDIA GeForce GTX 1650,3
+Huawei,MateBook D15,Intel Core i5 Gen 11,8.0,256.0,Integrated Graphics,3
+Huawei,MateBook D15,Apple M2,16.0,512.0,Intel Iris Xe,3
+Huawei,MateBook D15,Apple M2,8.0,512.0,Intel Iris Xe,3
+Acer,TravelMate P2,AMD Ryzen 5 7530U,8.0,512.0,NVIDIA GeForce MX450,3
+Acer,Swift 3,Intel Core i3 Gen 11,8.0,1000.0,Integrated Graphics,3
+Lenovo,ThinkBook 14,AMD Ryzen 3 5300U,16.0,256.0,NVIDIA GeForce MX450,3
+Huawei,MateBook D15,Apple M1,16.0,256.0,NVIDIA GeForce MX450,3
+Acer,Aspire 5,Apple M2,16.0,512.0,Integrated Graphics,3
+Lenovo,ThinkBook 14,AMD Ryzen 3 5300U,16.0,256.0,Intel Iris Xe,3
+Huawei,MateBook D14,AMD Ryzen 3 5300U,8.0,512.0,NVIDIA GeForce GTX 1650,3
+Lenovo,ThinkBook 14,Intel Core i5 Gen 11,8.0,128.0,Integrated Graphics,3
+Lenovo,IdeaPad Slim 3,Intel Core i3 Gen 11,16.0,256.0,Integrated Graphics,3
+Acer,Nitro 5,Intel Core i5 Gen 11,16.0,256.0,Integrated Graphics,3
+Acer,Nitro 5,AMD Ryzen 5 7530U,16.0,512.0,Intel Iris Xe,3
+Lenovo,IdeaPad Slim 3,Apple M1,16.0,256.0,NVIDIA GeForce GTX 1650,3
+Lenovo,IdeaPad Slim 3,AMD Ryzen 3 5300U,16.0,512.0,NVIDIA GeForce GTX 1650,3
+Acer,Swift 3,Apple M2,16.0,256.0,NVIDIA GeForce MX450,3
+Acer,Nitro 5,Intel Core i7 Gen 11,16.0,1000.0,NVIDIA GeForce GTX 1650,3
+Acer,Nitro 5,Intel Core i7 Gen 11,4.0,512.0,NVIDIA GeForce MX450,3
+Huawei,MateBook D15,Intel Core i5 Gen 11,16.0,256.0,Integrated Graphics,3
+Huawei,MateBook D15,Intel Core i5 Gen 12,8.0,256.0,Intel Iris Xe,3
+Dell,Vostro 14,AMD Ryzen 5 5500U,8.0,128.0,Intel Iris Xe,3
+Lenovo,IdeaPad Slim 3,AMD Ryzen 5 5500U,4.0,256.0,NVIDIA GeForce MX450,3
+ASUS,VivoBook 14,AMD Ryzen 5 7530U,8.0,512.0,NVIDIA GeForce MX450,3
+ASUS,VivoBook 14,AMD Ryzen 5 7530U,4.0,1000.0,NVIDIA GeForce GTX 1650,3
+Dell,Inspiron 14,Intel Core i5 Gen 12,4.0,512.0,NVIDIA GeForce MX450,3
+MSI,GF63 Thin,Apple M1,32.0,1000.0,NVIDIA GeForce GTX 1650,3
+MSI,GF63 Thin,Apple M2,8.0,256.0,NVIDIA GeForce MX450,3
+ASUS,TUF Gaming F15,Apple M1,16.0,256.0,Intel Iris Xe,3
+MSI,Prestige 14,AMD Ryzen 3 5300U,8.0,256.0,NVIDIA GeForce MX450,3
+MSI,Modern 14,Intel Core i5 Gen 12,4.0,512.0,NVIDIA GeForce GTX 1650,3
+MSI,Modern 14,Intel Core i5 Gen 12,8.0,512.0,NVIDIA GeForce GTX 1650,2
+MSI,Modern 14,Intel Core i3 Gen 11,16.0,512.0,NVIDIA GeForce GTX 1650,2
+MSI,Modern 14,Apple M2,8.0,128.0,Intel Iris Xe,2
+MSI,Modern 14,AMD Ryzen 7 5700U,8.0,256.0,Integrated Graphics,2
+ASUS,TUF Gaming F15,Intel Core i3 Gen 11,16.0,512.0,NVIDIA GeForce GTX 1650,2
+MSI,Prestige 14,AMD Ryzen 3 5300U,16.0,256.0,NVIDIA GeForce GTX 1650,2
+MSI,Modern 14,Intel Core i7 Gen 11,8.0,512.0,Integrated Graphics,2
+ASUS,TUF Gaming F15,AMD Ryzen 7 5700U,8.0,1000.0,NVIDIA GeForce GTX 1650,2
+ASUS,TUF Gaming F15,AMD Ryzen 7 5700U,8.0,512.0,NVIDIA GeForce GTX 1650,2
+ASUS,TUF Gaming F15,AMD Ryzen 7 5700U,8.0,128.0,NVIDIA GeForce MX450,2
+ASUS,TUF Gaming F15,AMD Ryzen 5 7530U,16.0,512.0,Intel Iris Xe,2
+MSI,GF63 Thin,AMD Ryzen 7 5700U,8.0,128.0,Intel Iris Xe,2
+Dell,Inspiron 14,Intel Core i5 Gen 12,16.0,512.0,Integrated Graphics,2
+Dell,Inspiron 14,Intel Core i5 Gen 11,16.0,512.0,Intel Iris Xe,2
+Dell,Inspiron 14,Intel Core i3 Gen 11,32.0,512.0,Intel Iris Xe,2
+Dell,Inspiron 14,Intel Core i3 Gen 11,16.0,256.0,Intel Iris Xe,2
+Dell,Vostro 14,AMD Ryzen 5 7530U,8.0,512.0,NVIDIA GeForce GTX 1650,2
+Dell,Latitude 5420,Intel Core i7 Gen 11,8.0,256.0,Integrated Graphics,2
+Lenovo,IdeaPad Slim 3,AMD Ryzen 5 7530U,8.0,256.0,NVIDIA GeForce GTX 1650,2
+Lenovo,IdeaPad Slim 3,AMD Ryzen 3 5300U,8.0,1000.0,NVIDIA GeForce GTX 1650,2
+Acer,Swift 3,AMD Ryzen 7 5700U,4.0,512.0,Intel Iris Xe,2
+Acer,Swift 3,AMD Ryzen 5 7530U,16.0,512.0,Integrated Graphics,2
+Acer,Nitro 5,Intel Core i5 Gen 12,8.0,128.0,Intel Iris Xe,2
+Huawei,MateBook D15,Intel Core i5 Gen 11,8.0,512.0,Integrated Graphics,2
+Acer,Nitro 5,Intel Core i5 Gen 11,4.0,512.0,Intel Iris Xe,2
+Acer,Nitro 5,Apple M2,4.0,256.0,NVIDIA GeForce MX450,2
+Acer,Nitro 5,Apple M1,16.0,256.0,Integrated Graphics,2
+Acer,Nitro 5,AMD Ryzen 5 7530U,8.0,512.0,NVIDIA GeForce GTX 1650,2
+Lenovo,IdeaPad Slim 3,Apple M1,8.0,1000.0,Intel Iris Xe,2
+Lenovo,IdeaPad Slim 3,Apple M1,4.0,512.0,Intel Iris Xe,2
+Lenovo,IdeaPad Slim 3,AMD Ryzen 7 5700U,16.0,512.0,NVIDIA GeForce MX450,2
+Huawei,MateBook D15,Intel Core i3 Gen 11,16.0,512.0,Intel Iris Xe,2
+Huawei,MateBook D15,Apple M2,8.0,512.0,NVIDIA GeForce GTX 1650,2
+Acer,TravelMate P2,AMD Ryzen 5 7530U,8.0,128.0,NVIDIA GeForce MX450,2
+Acer,TravelMate P2,AMD Ryzen 5 5500U,8.0,1000.0,Intel Iris Xe,2
+Acer,TravelMate P2,AMD Ryzen 5 5500U,8.0,512.0,NVIDIA GeForce GTX 1650,2
+Acer,TravelMate P2,AMD Ryzen 5 5500U,4.0,256.0,NVIDIA GeForce MX450,2
+Acer,Swift 3,Intel Core i5 Gen 11,16.0,512.0,Intel Iris Xe,2
+Huawei,MateBook D15,AMD Ryzen 7 5700U,32.0,256.0,Intel Iris Xe,2
+Lenovo,ThinkBook 14,AMD Ryzen 5 5500U,8.0,512.0,Intel Iris Xe,2
+Acer,Aspire 5,Intel Core i5 Gen 12,16.0,512.0,NVIDIA GeForce MX450,2
+Acer,Aspire 5,Intel Core i3 Gen 11,16.0,512.0,NVIDIA GeForce GTX 1650,2
+Acer,Aspire 5,Intel Core i3 Gen 11,16.0,256.0,NVIDIA GeForce GTX 1650,2
+Acer,Aspire 5,Apple M2,8.0,256.0,NVIDIA GeForce MX450,2
+Acer,Aspire 5,Apple M1,16.0,256.0,Intel Iris Xe,2
+Acer,Aspire 5,AMD Ryzen 7 5700U,8.0,512.0,Intel Iris Xe,2
+Lenovo,IdeaPad Slim 3,Intel Core i7 Gen 11,16.0,512.0,NVIDIA GeForce GTX 1650,2
+Lenovo,IdeaPad Slim 3,Intel Core i5 Gen 12,16.0,1000.0,NVIDIA GeForce MX450,2
+Huawei,MateBook D15,AMD Ryzen 7 5700U,16.0,512.0,NVIDIA GeForce GTX 1650,2
+Huawei,MateBook D15,AMD Ryzen 7 5700U,16.0,512.0,Integrated Graphics,2
+Huawei,MateBook D15,AMD Ryzen 5 7530U,32.0,256.0,Intel Iris Xe,2
+Huawei,MateBook D15,AMD Ryzen 5 5500U,16.0,512.0,NVIDIA GeForce GTX 1650,2
+Huawei,MateBook D15,AMD Ryzen 5 5500U,8.0,512.0,NVIDIA GeForce MX450,2
+Huawei,MateBook D15,AMD Ryzen 5 5500U,8.0,256.0,NVIDIA GeForce GTX 1650,2
+Huawei,MateBook D15,AMD Ryzen 3 5300U,16.0,512.0,Integrated Graphics,2
+Acer,TravelMate P2,Intel Core i3 Gen 11,8.0,512.0,NVIDIA GeForce MX450,2
+Acer,TravelMate P2,Intel Core i3 Gen 11,8.0,256.0,NVIDIA GeForce GTX 1650,2
+Acer,TravelMate P2,Intel Core i3 Gen 11,4.0,256.0,Intel Iris Xe,2
+Acer,TravelMate P2,Apple M2,8.0,512.0,Intel Iris Xe,2
+Acer,TravelMate P2,AMD Ryzen 7 5700U,8.0,256.0,Integrated Graphics,2
+Acer,TravelMate P2,AMD Ryzen 5 7530U,16.0,512.0,NVIDIA GeForce GTX 1650,2
+Apple,MacBook Air M1,AMD Ryzen 3 5300U,16.0,512.0,Integrated Graphics,2
+Acer,TravelMate P2,Intel Core i5 Gen 12,32.0,512.0,Integrated Graphics,2
+Acer,TravelMate P2,Intel Core i5 Gen 12,16.0,1000.0,Intel Iris Xe,2
+Acer,TravelMate P2,Intel Core i5 Gen 12,8.0,1000.0,Intel Iris Xe,2
+Huawei,MateBook D14,Intel Core i7 Gen 11,16.0,256.0,Intel Iris Xe,2
+Huawei,MateBook D14,Intel Core i5 Gen 12,16.0,512.0,Integrated Graphics,2
+Huawei,MateBook D14,Intel Core i3 Gen 11,8.0,128.0,Integrated Graphics,2
+Huawei,MateBook D14,Apple M2,16.0,512.0,NVIDIA GeForce GTX 1650,2
+Huawei,MateBook D14,Apple M2,16.0,128.0,Integrated Graphics,2
+Huawei,MateBook D14,AMD Ryzen 7 5700U,16.0,512.0,NVIDIA GeForce GTX 1650,2
+Huawei,MateBook D14,AMD Ryzen 7 5700U,4.0,1000.0,Intel Iris Xe,2
+Huawei,MateBook D14,AMD Ryzen 5 7530U,32.0,1000.0,Intel Iris Xe,2
+Huawei,MateBook D14,AMD Ryzen 5 7530U,16.0,512.0,NVIDIA GeForce GTX 1650,2
+Lenovo,ThinkBook 14,Intel Core i5 Gen 11,4.0,128.0,Intel Iris Xe,2
+Lenovo,ThinkBook 14,Intel Core i3 Gen 11,8.0,256.0,Intel Iris Xe,2
+Lenovo,ThinkBook 14,Apple M2,16.0,512.0,Intel Iris Xe,2
+Acer,Aspire 5,AMD Ryzen 3 5300U,16.0,256.0,NVIDIA GeForce MX450,2
+ASUS,ZenBook 14,Intel Core i7 Gen 11,16.0,512.0,Intel Iris Xe,2
+ASUS,ZenBook 14,Intel Core i5 Gen 12,8.0,512.0,NVIDIA GeForce MX450,2
+ASUS,ZenBook 14,Apple M2,8.0,512.0,Integrated Graphics,2
+ASUS,ZenBook 14,Apple M2,8.0,128.0,Intel Iris Xe,2
+Lenovo,ThinkBook 14,Apple M1,32.0,512.0,Intel Iris Xe,2
+Lenovo,ThinkBook 14,AMD Ryzen 5 5500U,16.0,256.0,Integrated Graphics,2
+Apple,MacBook Air M1,Intel Core i3 Gen 11,8.0,1000.0,NVIDIA GeForce MX450,2
+Apple,MacBook Air M1,Intel Core i3 Gen 11,8.0,512.0,Integrated Graphics,2
+Apple,MacBook Air M1,Apple M1,32.0,128.0,NVIDIA GeForce MX450,2
+Apple,MacBook Air M1,AMD Ryzen 7 5700U,16.0,512.0,NVIDIA GeForce GTX 1650,2
+HP,Victus 15,Intel Core i7 Gen 11,8.0,1000.0,Intel Iris Xe,2
+HP,Victus 15,Intel Core i5 Gen 11,16.0,256.0,NVIDIA GeForce GTX 1650,2
+HP,Victus 15,Intel Core i5 Gen 11,16.0,128.0,Integrated Graphics,2
+HP,Victus 15,Intel Core i5 Gen 11,8.0,512.0,Integrated Graphics,2
+HP,Victus 15,Intel Core i3 Gen 11,16.0,512.0,Integrated Graphics,2
+HP,Victus 15,Intel Core i3 Gen 11,8.0,1000.0,NVIDIA GeForce MX450,2
+Apple,MacBook Air M2,Apple M2,16.0,512.0,Integrated Graphics,2
+Apple,MacBook Air M2,Apple M2,8.0,512.0,NVIDIA GeForce GTX 1650,2
+Apple,MacBook Air M2,Apple M1,16.0,512.0,NVIDIA GeForce MX450,2
+Apple,MacBook Air M2,AMD Ryzen 5 5500U,8.0,256.0,Intel Iris Xe,2
+Apple,MacBook Air M1,Intel Core i7 Gen 11,16.0,256.0,Intel Iris Xe,2
+HP,Victus 15,AMD Ryzen 7 5700U,16.0,256.0,NVIDIA GeForce GTX 1650,2
+HP,Victus 15,AMD Ryzen 7 5700U,8.0,512.0,NVIDIA GeForce GTX 1650,2
+HP,Victus 15,AMD Ryzen 5 7530U,32.0,256.0,Integrated Graphics,2
+HP,Victus 15,AMD Ryzen 3 5300U,16.0,512.0,NVIDIA GeForce MX450,2
+Lenovo,ThinkPad E14,AMD Ryzen 5 5500U,8.0,512.0,NVIDIA GeForce GTX 1650,2
+ASUS,ZenBook 14,Apple M1,16.0,256.0,NVIDIA GeForce MX450,2
+ASUS,ZenBook 14,Apple M1,8.0,256.0,Integrated Graphics,2
+ASUS,ZenBook 14,AMD Ryzen 5 7530U,8.0,256.0,NVIDIA GeForce MX450,2
+ASUS,ZenBook 14,AMD Ryzen 5 5500U,32.0,256.0,Intel Iris Xe,2
+ASUS,ZenBook 14,AMD Ryzen 5 5500U,16.0,512.0,NVIDIA GeForce GTX 1650,2
+ASUS,ZenBook 14,AMD Ryzen 5 5500U,8.0,512.0,Integrated Graphics,2
+Lenovo,ThinkPad E14,AMD Ryzen 3 5300U,8.0,512.0,Integrated Graphics,2
+Lenovo,ThinkBook 14,Intel Core i5 Gen 11,16.0,512.0,Integrated Graphics,2
+HP,ProBook 440,Intel Core i7 Gen 11,16.0,512.0,Integrated Graphics,2
+HP,ProBook 440,Intel Core i7 Gen 11,8.0,1000.0,Integrated Graphics,2
+Apple,MacBook Pro 13 2020,AMD Ryzen 5 7530U,16.0,512.0,Integrated Graphics,2
+Apple,MacBook Pro 13 2020,AMD Ryzen 5 5500U,8.0,512.0,NVIDIA GeForce GTX 1650,2
+Apple,MacBook Pro 13 2020,AMD Ryzen 3 5300U,16.0,256.0,NVIDIA GeForce GTX 1650,2
+Apple,MacBook Pro 13 2020,AMD Ryzen 3 5300U,8.0,512.0,Intel Iris Xe,2
+Apple,MacBook Air M2,Intel Core i5 Gen 12,32.0,1000.0,Intel Iris Xe,2
+Apple,MacBook Air M2,Intel Core i5 Gen 11,32.0,512.0,NVIDIA GeForce GTX 1650,2
+HP,ProBook 440,Intel Core i5 Gen 12,8.0,512.0,Integrated Graphics,2
+HP,ProBook 440,Apple M2,32.0,1000.0,Intel Iris Xe,2
+HP,ProBook 440,Apple M2,8.0,1000.0,Intel Iris Xe,2
+HP,ProBook 440,Apple M1,8.0,256.0,NVIDIA GeForce MX450,2
+HP,ProBook 440,AMD Ryzen 7 5700U,32.0,512.0,Intel Iris Xe,2
+Axioo,MyBook Hype 5,Intel Core i5 Gen 11,8.0,256.0,NVIDIA GeForce GTX 1650,2
+Axioo,MyBook Hype 5,Apple M2,16.0,512.0,NVIDIA GeForce MX450,2
+Axioo,MyBook Hype 5,Apple M1,8.0,128.0,NVIDIA GeForce MX450,2
+Axioo,MyBook Hype 5,Apple M1,4.0,256.0,Intel Iris Xe,2
+Axioo,MyBook Hype 5,AMD Ryzen 7 5700U,16.0,512.0,NVIDIA GeForce GTX 1650,2
+Apple,MacBook Pro 13 2020,AMD Ryzen 5 7530U,32.0,512.0,NVIDIA GeForce GTX 1650,2
+HP,ProBook 440,AMD Ryzen 7 5700U,8.0,256.0,Integrated Graphics,2
+HP,ProBook 440,AMD Ryzen 3 5300U,32.0,512.0,NVIDIA GeForce MX450,2
+HP,ProBook 440,AMD Ryzen 3 5300U,8.0,256.0,Intel Iris Xe,2
+ASUS,VivoBook 15,Intel Core i7 Gen 11,8.0,512.0,NVIDIA GeForce MX450,2
+ASUS,VivoBook 15,Intel Core i5 Gen 12,16.0,256.0,NVIDIA GeForce MX450,2
+ASUS,VivoBook 15,Intel Core i5 Gen 12,8.0,512.0,Integrated Graphics,2
+ASUS,VivoBook 15,Intel Core i5 Gen 11,16.0,512.0,Intel Iris Xe,2
+ASUS,VivoBook 15,Intel Core i5 Gen 11,16.0,256.0,NVIDIA GeForce GTX 1650,2
+ASUS,VivoBook 15,Intel Core i5 Gen 11,16.0,256.0,Integrated Graphics,2
+ASUS,VivoBook 15,Intel Core i3 Gen 11,32.0,256.0,Intel Iris Xe,2
+ASUS,VivoBook 15,Intel Core i3 Gen 11,8.0,512.0,Integrated Graphics,2
+Lenovo,ThinkPad E14,Intel Core i5 Gen 11,4.0,512.0,Integrated Graphics,2
+Lenovo,ThinkPad E14,Intel Core i3 Gen 11,16.0,256.0,NVIDIA GeForce GTX 1650,2
+Lenovo,ThinkPad E14,Intel Core i3 Gen 11,4.0,128.0,NVIDIA GeForce MX450,2
+Lenovo,ThinkPad E14,Apple M1,16.0,512.0,NVIDIA GeForce MX450,2
+Lenovo,ThinkPad E14,Apple M1,16.0,512.0,NVIDIA GeForce GTX 1650,2
+HP,Pavilion 14,Intel Core i7 Gen 11,16.0,256.0,NVIDIA GeForce MX450,2
+Axioo,Pongo 725,Apple M1,16.0,512.0,NVIDIA GeForce GTX 1650,2
+Axioo,Pongo 725,Apple M1,8.0,256.0,NVIDIA GeForce GTX 1650,2
+Axioo,Pongo 725,AMD Ryzen 3 5300U,16.0,512.0,Integrated Graphics,2
+Axioo,MyBook Hype 5,Intel Core i7 Gen 11,32.0,512.0,NVIDIA GeForce MX450,2
+HP,Pavilion 14,Intel Core i3 Gen 11,32.0,512.0,NVIDIA GeForce GTX 1650,2
+Lenovo,ThinkPad T14,AMD Ryzen 3 5300U,8.0,256.0,NVIDIA GeForce MX450,2
+ASUS,VivoBook 15,Apple M2,16.0,512.0,NVIDIA GeForce MX450,2
+ASUS,VivoBook 15,Apple M2,8.0,256.0,Intel Iris Xe,2
+ASUS,VivoBook 15,Apple M1,8.0,512.0,NVIDIA GeForce MX450,2
+ASUS,VivoBook 15,AMD Ryzen 7 5700U,16.0,256.0,Integrated Graphics,2
+ASUS,VivoBook 15,AMD Ryzen 5 7530U,16.0,512.0,NVIDIA GeForce GTX 1650,2
+ASUS,VivoBook 15,AMD Ryzen 5 7530U,16.0,512.0,Intel Iris Xe,2
+ASUS,VivoBook 15,AMD Ryzen 5 7530U,8.0,512.0,Integrated Graphics,2
+HP,Pavilion 14,Apple M1,16.0,512.0,Integrated Graphics,2
+HP,Pavilion 14,Apple M1,16.0,256.0,Intel Iris Xe,2
+Axioo,Slimbook 14,AMD Ryzen 5 5500U,16.0,256.0,Integrated Graphics,2
+Axioo,Slimbook 14,AMD Ryzen 5 5500U,8.0,512.0,Integrated Graphics,2
+Axioo,Slimbook 14,AMD Ryzen 3 5300U,16.0,256.0,Intel Iris Xe,2
+Axioo,Pongo 725,Intel Core i5 Gen 12,16.0,128.0,NVIDIA GeForce GTX 1650,2
+Axioo,Pongo 725,Intel Core i5 Gen 11,16.0,256.0,NVIDIA GeForce GTX 1650,2
+HP,Pavilion 14,AMD Ryzen 5 7530U,16.0,512.0,Integrated Graphics,2
+Lenovo,ThinkPad T14,Intel Core i5 Gen 11,16.0,512.0,NVIDIA GeForce GTX 1650,2
+Lenovo,ThinkPad T14,Intel Core i5 Gen 11,8.0,256.0,NVIDIA GeForce MX450,2
+ASUS,VivoBook 15,AMD Ryzen 3 5300U,16.0,128.0,Intel Iris Xe,2
+ASUS,VivoBook 14,Intel Core i7 Gen 11,32.0,512.0,NVIDIA GeForce MX450,2
+ASUS,VivoBook 14,Intel Core i7 Gen 11,16.0,256.0,Intel Iris Xe,2
+ASUS,VivoBook 14,Intel Core i5 Gen 11,16.0,256.0,NVIDIA GeForce MX450,2
+ASUS,VivoBook 14,Intel Core i5 Gen 11,4.0,1000.0,Integrated Graphics,2
+Lenovo,ThinkPad T14,Apple M1,16.0,256.0,Integrated Graphics,2
+Lenovo,ThinkPad T14,AMD Ryzen 5 5500U,16.0,256.0,NVIDIA GeForce MX450,2
+HP,Pavilion 14,AMD Ryzen 5 5500U,8.0,1000.0,Integrated Graphics,2
+HP,EliteBook 840,Intel Core i7 Gen 11,8.0,512.0,Intel Iris Xe,2
+HP,EliteBook 840,Intel Core i5 Gen 12,32.0,512.0,Intel Iris Xe,2
+HP,EliteBook 840,Intel Core i5 Gen 11,16.0,256.0,NVIDIA GeForce MX450,2
+Dell,G15,AMD Ryzen 5 5500U,16.0,512.0,NVIDIA GeForce GTX 1650,2
+Dell,G15,AMD Ryzen 3 5300U,8.0,1000.0,NVIDIA GeForce GTX 1650,2
+Axioo,Slimbook 14,Apple M2,8.0,512.0,NVIDIA GeForce GTX 1650,2
+Axioo,Slimbook 14,Apple M2,8.0,256.0,Integrated Graphics,2
+Axioo,Slimbook 14,Apple M1,16.0,1000.0,NVIDIA GeForce MX450,2
+Dell,G15,Intel Core i3 Gen 11,32.0,256.0,Intel Iris Xe,2
+Dell,G15,Intel Core i3 Gen 11,16.0,512.0,Intel Iris Xe,2
+Dell,G15,Intel Core i3 Gen 11,8.0,256.0,NVIDIA GeForce MX450,2
+Dell,G15,Apple M2,16.0,512.0,NVIDIA GeForce MX450,2
+Dell,G15,Apple M1,8.0,256.0,Integrated Graphics,2
+Dell,G15,AMD Ryzen 7 5700U,32.0,512.0,Integrated Graphics,2
+HP,EliteBook 840,Intel Core i3 Gen 11,4.0,1000.0,Integrated Graphics,2
+HP,EliteBook 840,Apple M2,8.0,256.0,NVIDIA GeForce GTX 1650,2
+HP,EliteBook 840,AMD Ryzen 5 7530U,32.0,256.0,Integrated Graphics,2
+HP,EliteBook 840,AMD Ryzen 5 5500U,4.0,256.0,NVIDIA GeForce GTX 1650,2
+ASUS,VivoBook 14,Apple M2,32.0,512.0,NVIDIA GeForce MX450,2
+ASUS,VivoBook 14,Apple M2,16.0,256.0,NVIDIA GeForce GTX 1650,2
+ASUS,VivoBook 14,AMD Ryzen 7 5700U,16.0,256.0,Intel Iris Xe,2
+ASUS,VivoBook 14,AMD Ryzen 7 5700U,8.0,512.0,NVIDIA GeForce GTX 1650,2
+MSI,GF63 Thin,AMD Ryzen 5 7530U,8.0,1000.0,NVIDIA GeForce GTX 1650,2
+MSI,GF63 Thin,AMD Ryzen 5 5500U,16.0,512.0,NVIDIA GeForce GTX 1650,2
+MSI,GF63 Thin,AMD Ryzen 5 5500U,16.0,128.0,Intel Iris Xe,2
+MSI,GF63 Thin,AMD Ryzen 3 5300U,8.0,512.0,NVIDIA GeForce GTX 1650,2
+Lenovo,ThinkPad T14,Intel Core i7 Gen 11,16.0,1000.0,NVIDIA GeForce MX450,2
+Lenovo,ThinkPad T14,Intel Core i7 Gen 11,16.0,256.0,NVIDIA GeForce GTX 1650,2
+Lenovo,ThinkPad T14,Intel Core i7 Gen 11,16.0,256.0,Integrated Graphics,2
+Lenovo,ThinkPad T14,Intel Core i5 Gen 12,8.0,512.0,Integrated Graphics,2
+Lenovo,ThinkPad T14,Intel Core i5 Gen 12,8.0,256.0,Intel Iris Xe,2
+Lenovo,ThinkPad T14,Intel Core i5 Gen 11,32.0,256.0,NVIDIA GeForce MX450,2
+Dell,Inspiron 14,Apple M2,16.0,256.0,NVIDIA GeForce MX450,2
+Dell,Inspiron 14,AMD Ryzen 7 5700U,8.0,512.0,Integrated Graphics,2
+Dell,Inspiron 14,AMD Ryzen 5 7530U,16.0,256.0,Intel Iris Xe,2
+Dell,Inspiron 14,AMD Ryzen 3 5300U,16.0,512.0,NVIDIA GeForce MX450,2
+Dell,Inspiron 14,AMD Ryzen 3 5300U,8.0,512.0,Integrated Graphics,2
+Dell,Vostro 14,Intel Core i5 Gen 11,16.0,256.0,Intel Iris Xe,2
+Dell,Vostro 14,Apple M2,16.0,512.0,NVIDIA GeForce MX450,2
+Dell,Vostro 14,Apple M1,8.0,512.0,Intel Iris Xe,2
+Dell,Vostro 14,AMD Ryzen 7 5700U,16.0,1000.0,Integrated Graphics,2
+ASUS,TUF Gaming F15,AMD Ryzen 5 5500U,8.0,1000.0,Intel Iris Xe,2
+ASUS,TUF Gaming F15,AMD Ryzen 5 5500U,8.0,256.0,Integrated Graphics,2
+ASUS,TUF Gaming F15,Intel Core i7 Gen 11,8.0,256.0,NVIDIA GeForce MX450,2
+ASUS,TUF Gaming F15,Intel Core i7 Gen 11,4.0,512.0,Intel Iris Xe,2
+ASUS,TUF Gaming F15,Intel Core i5 Gen 12,16.0,512.0,Intel Iris Xe,2
+ASUS,TUF Gaming F15,Intel Core i5 Gen 12,8.0,1000.0,Intel Iris Xe,2
+ASUS,TUF Gaming F15,Intel Core i5 Gen 12,8.0,128.0,NVIDIA GeForce MX450,2
+ASUS,VivoBook 14,Intel Core i3 Gen 11,16.0,1000.0,NVIDIA GeForce GTX 1650,2
+Dell,Latitude 5420,AMD Ryzen 5 7530U,8.0,256.0,NVIDIA GeForce MX450,2
+Dell,Latitude 5420,AMD Ryzen 5 5500U,16.0,128.0,NVIDIA GeForce GTX 1650,2
+Dell,Latitude 5420,AMD Ryzen 3 5300U,16.0,128.0,NVIDIA GeForce GTX 1650,2
+Dell,Inspiron 14,Intel Core i7 Gen 11,4.0,1000.0,NVIDIA GeForce MX450,2
+Dell,Inspiron 14,Intel Core i5 Gen 12,32.0,512.0,Integrated Graphics,2
+ASUS,TUF Gaming F15,Intel Core i3 Gen 11,8.0,128.0,Integrated Graphics,2
+ASUS,TUF Gaming F15,Apple M2,8.0,1000.0,NVIDIA GeForce MX450,2
+ASUS,TUF Gaming F15,Apple M1,32.0,512.0,Intel Iris Xe,2
+MSI,GF63 Thin,Intel Core i5 Gen 11,8.0,512.0,NVIDIA GeForce GTX 1650,2
+MSI,GF63 Thin,Intel Core i5 Gen 11,4.0,512.0,Intel Iris Xe,2
+Dell,Latitude 5420,Intel Core i5 Gen 12,16.0,256.0,NVIDIA GeForce GTX 1650,2
+MSI,Prestige 14,Intel Core i5 Gen 12,32.0,256.0,NVIDIA GeForce MX450,2
+Dell,Latitude 5420,Intel Core i3 Gen 11,16.0,1000.0,Intel Iris Xe,2
+MSI,Prestige 14,Intel Core i5 Gen 12,16.0,256.0,Intel Iris Xe,2
+MSI,Prestige 14,Intel Core i3 Gen 11,32.0,128.0,Integrated Graphics,2
+MSI,Prestige 14,Intel Core i3 Gen 11,16.0,256.0,NVIDIA GeForce GTX 1650,2
+ASUS,TUF Gaming F15,Apple M2,16.0,512.0,Integrated Graphics,2
+MSI,Prestige 14,Intel Core i7 Gen 11,32.0,256.0,NVIDIA GeForce MX450,1
+ASUS,TUF Gaming F15,AMD Ryzen 3 5300U,8.0,512.0,NVIDIA GeForce MX450,1
+ASUS,TUF Gaming F15,AMD Ryzen 5 7530U,32.0,256.0,NVIDIA GeForce MX450,1
+ASUS,TUF Gaming F15,Apple M1,8.0,1000.0,NVIDIA GeForce MX450,1
+MSI,Prestige 14,AMD Ryzen 3 5300U,16.0,128.0,NVIDIA GeForce GTX 1650,1
+MSI,Prestige 14,AMD Ryzen 5 5500U,4.0,512.0,Intel Iris Xe,1
+MSI,Prestige 14,Apple M1,8.0,256.0,NVIDIA GeForce GTX 1650,1
+MSI,Prestige 14,Apple M1,16.0,256.0,Integrated Graphics,1
+ASUS,TUF Gaming F15,Intel Core i3 Gen 11,16.0,256.0,Intel Iris Xe,1
+ASUS,TUF Gaming F15,Intel Core i3 Gen 11,8.0,512.0,Integrated Graphics,1
+ASUS,TUF Gaming F15,Apple M2,8.0,1000.0,Intel Iris Xe,1
+ASUS,TUF Gaming F15,Apple M2,8.0,128.0,Intel Iris Xe,1
+ASUS,TUF Gaming F15,Apple M2,4.0,256.0,NVIDIA GeForce MX450,1
+MSI,Modern 14,AMD Ryzen 3 5300U,8.0,512.0,NVIDIA GeForce MX450,1
+MSI,GF63 Thin,Intel Core i7 Gen 11,16.0,1000.0,NVIDIA GeForce MX450,1
+MSI,GF63 Thin,Intel Core i7 Gen 11,8.0,512.0,NVIDIA GeForce GTX 1650,1
+MSI,GF63 Thin,Intel Core i5 Gen 12,16.0,256.0,NVIDIA GeForce MX450,1
+MSI,GF63 Thin,Intel Core i3 Gen 11,32.0,1000.0,Intel Iris Xe,1
+MSI,GF63 Thin,Intel Core i3 Gen 11,8.0,512.0,Intel Iris Xe,1
+MSI,GF63 Thin,AMD Ryzen 7 5700U,8.0,512.0,Integrated Graphics,1
+ASUS,VivoBook 14,AMD Ryzen 5 7530U,16.0,128.0,Integrated Graphics,1
+ASUS,TUF Gaming F15,Intel Core i7 Gen 11,8.0,256.0,Integrated Graphics,1
+ASUS,TUF Gaming F15,Intel Core i5 Gen 12,16.0,512.0,NVIDIA GeForce GTX 1650,1
+ASUS,TUF Gaming F15,Intel Core i5 Gen 12,4.0,256.0,Integrated Graphics,1
+Dell,Inspiron 14,AMD Ryzen 7 5700U,16.0,128.0,NVIDIA GeForce MX450,1
+Dell,Inspiron 14,AMD Ryzen 7 5700U,8.0,512.0,NVIDIA GeForce GTX 1650,1
+Dell,Inspiron 14,AMD Ryzen 5 7530U,16.0,512.0,NVIDIA GeForce MX450,1
+Dell,Inspiron 14,AMD Ryzen 5 5500U,8.0,512.0,Intel Iris Xe,1
+Dell,Inspiron 14,AMD Ryzen 3 5300U,16.0,512.0,NVIDIA GeForce GTX 1650,1
+Dell,Vostro 14,Intel Core i7 Gen 11,8.0,1000.0,NVIDIA GeForce GTX 1650,1
+Dell,Vostro 14,Intel Core i5 Gen 12,16.0,512.0,NVIDIA GeForce MX450,1
+Dell,Vostro 14,Intel Core i5 Gen 12,16.0,256.0,NVIDIA GeForce GTX 1650,1
+Dell,Vostro 14,Intel Core i5 Gen 11,32.0,512.0,NVIDIA GeForce GTX 1650,1
+Dell,Vostro 14,Intel Core i5 Gen 11,16.0,256.0,NVIDIA GeForce GTX 1650,1
+Dell,Vostro 14,Intel Core i5 Gen 11,8.0,256.0,NVIDIA GeForce GTX 1650,1
+Dell,Vostro 14,Apple M2,16.0,512.0,NVIDIA GeForce GTX 1650,1
+Dell,Vostro 14,Apple M2,8.0,512.0,NVIDIA GeForce MX450,1
+Dell,Vostro 14,Apple M1,16.0,512.0,Integrated Graphics,1
+Dell,Vostro 14,Apple M1,4.0,512.0,NVIDIA GeForce GTX 1650,1
+Dell,Latitude 5420,AMD Ryzen 7 5700U,16.0,512.0,NVIDIA GeForce GTX 1650,1
+Dell,G15,Intel Core i3 Gen 11,16.0,512.0,NVIDIA GeForce GTX 1650,1
+Dell,G15,Intel Core i3 Gen 11,8.0,512.0,NVIDIA GeForce GTX 1650,1
+Dell,G15,Apple M2,16.0,512.0,Integrated Graphics,1
+Dell,G15,Apple M2,16.0,256.0,NVIDIA GeForce GTX 1650,1
+Dell,G15,Apple M1,8.0,512.0,NVIDIA GeForce GTX 1650,1
+Dell,G15,AMD Ryzen 7 5700U,16.0,256.0,NVIDIA GeForce MX450,1
+HP,EliteBook 840,Intel Core i3 Gen 11,8.0,256.0,Intel Iris Xe,1
+HP,EliteBook 840,Apple M2,16.0,512.0,Intel Iris Xe,1
+HP,EliteBook 840,Apple M1,32.0,512.0,Integrated Graphics,1
+HP,EliteBook 840,Apple M1,8.0,256.0,NVIDIA GeForce MX450,1
+HP,EliteBook 840,AMD Ryzen 5 5500U,16.0,1000.0,NVIDIA GeForce GTX 1650,1
+HP,EliteBook 840,AMD Ryzen 5 5500U,16.0,512.0,Intel Iris Xe,1
+HP,EliteBook 840,AMD Ryzen 5 5500U,16.0,256.0,Intel Iris Xe,1
+HP,EliteBook 840,AMD Ryzen 5 5500U,8.0,1000.0,NVIDIA GeForce MX450,1
+HP,EliteBook 840,AMD Ryzen 5 5500U,8.0,512.0,NVIDIA GeForce GTX 1650,1
+Dell,Inspiron 14,Intel Core i3 Gen 11,8.0,1000.0,NVIDIA GeForce GTX 1650,1
+Axioo,Pongo 725,Intel Core i7 Gen 11,4.0,256.0,NVIDIA GeForce GTX 1650,1
+Axioo,Pongo 725,Intel Core i5 Gen 12,8.0,512.0,NVIDIA GeForce GTX 1650,1
+HP,Pavilion 14,Apple M1,4.0,256.0,NVIDIA GeForce MX450,1
+HP,Pavilion 14,AMD Ryzen 7 5700U,16.0,512.0,Integrated Graphics,1
+HP,EliteBook 840,Intel Core i7 Gen 11,16.0,512.0,Integrated Graphics,1
+HP,EliteBook 840,Intel Core i5 Gen 12,16.0,512.0,NVIDIA GeForce MX450,1
+HP,EliteBook 840,Intel Core i5 Gen 12,16.0,256.0,NVIDIA GeForce MX450,1
+Dell,G15,AMD Ryzen 5 5500U,16.0,256.0,NVIDIA GeForce GTX 1650,1
+Dell,G15,AMD Ryzen 5 5500U,8.0,256.0,NVIDIA GeForce GTX 1650,1
+Dell,G15,AMD Ryzen 3 5300U,8.0,512.0,NVIDIA GeForce MX450,1
+Dell,G15,AMD Ryzen 3 5300U,8.0,256.0,Integrated Graphics,1
+Axioo,Slimbook 14,Intel Core i5 Gen 12,8.0,1000.0,NVIDIA GeForce GTX 1650,1
+Axioo,Slimbook 14,Intel Core i3 Gen 11,8.0,512.0,NVIDIA GeForce MX450,1
+Axioo,Slimbook 14,Apple M1,16.0,512.0,NVIDIA GeForce GTX 1650,1
+Dell,G15,Intel Core i5 Gen 11,8.0,512.0,Integrated Graphics,1
+Dell,G15,Intel Core i3 Gen 11,16.0,1000.0,Integrated Graphics,1
+Axioo,Pongo 725,AMD Ryzen 3 5300U,16.0,1000.0,Integrated Graphics,1
+Axioo,MyBook Hype 5,Intel Core i5 Gen 12,8.0,512.0,Intel Iris Xe,1
+HP,Pavilion 14,Intel Core i3 Gen 11,32.0,128.0,NVIDIA GeForce GTX 1650,1
+HP,Pavilion 14,Intel Core i3 Gen 11,16.0,512.0,NVIDIA GeForce MX450,1
+HP,Pavilion 14,Intel Core i3 Gen 11,8.0,1000.0,Intel Iris Xe,1
+HP,Pavilion 14,Intel Core i3 Gen 11,8.0,256.0,Intel Iris Xe,1
+HP,Pavilion 14,Intel Core i3 Gen 11,8.0,256.0,Integrated Graphics,1
+HP,Pavilion 14,Apple M2,32.0,256.0,NVIDIA GeForce MX450,1
+HP,Pavilion 14,Apple M2,8.0,512.0,NVIDIA GeForce GTX 1650,1
+HP,Pavilion 14,Apple M1,8.0,512.0,Intel Iris Xe,1
+HP,Pavilion 14,Apple M1,8.0,128.0,Intel Iris Xe,1
+Axioo,Slimbook 14,AMD Ryzen 5 7530U,8.0,512.0,Integrated Graphics,1
+Axioo,Slimbook 14,AMD Ryzen 5 7530U,4.0,512.0,NVIDIA GeForce MX450,1
+Axioo,Slimbook 14,AMD Ryzen 5 5500U,32.0,256.0,NVIDIA GeForce GTX 1650,1
+Axioo,Slimbook 14,AMD Ryzen 3 5300U,8.0,1000.0,Integrated Graphics,1
+Axioo,Pongo 725,Intel Core i7 Gen 11,16.0,1000.0,Integrated Graphics,1
+Apple,MacBook Pro 13 2020,Apple M1,8.0,512.0,NVIDIA GeForce MX450,1
+Apple,MacBook Pro 13 2020,Apple M1,8.0,256.0,Integrated Graphics,1
+HP,ProBook 440,AMD Ryzen 7 5700U,4.0,256.0,Intel Iris Xe,1
+HP,ProBook 440,AMD Ryzen 5 7530U,8.0,512.0,NVIDIA GeForce GTX 1650,1
+HP,Pavilion 14,Intel Core i7 Gen 11,8.0,512.0,Integrated Graphics,1
+HP,Pavilion 14,Intel Core i5 Gen 12,16.0,512.0,NVIDIA GeForce MX450,1
+HP,Pavilion 14,Intel Core i5 Gen 11,32.0,1000.0,Intel Iris Xe,1
+HP,Pavilion 14,Intel Core i5 Gen 11,16.0,1000.0,Integrated Graphics,1
+HP,Pavilion 14,Intel Core i5 Gen 11,16.0,256.0,Intel Iris Xe,1
+Axioo,Pongo 725,Intel Core i5 Gen 11,4.0,512.0,Intel Iris Xe,1
+Axioo,Pongo 725,Intel Core i5 Gen 11,4.0,128.0,NVIDIA GeForce GTX 1650,1
+Axioo,Pongo 725,Apple M2,16.0,256.0,NVIDIA GeForce GTX 1650,1
+Axioo,Pongo 725,AMD Ryzen 7 5700U,8.0,1000.0,NVIDIA GeForce GTX 1650,1
+Axioo,Pongo 725,AMD Ryzen 7 5700U,8.0,512.0,NVIDIA GeForce MX450,1
+Axioo,Pongo 725,AMD Ryzen 5 7530U,16.0,256.0,NVIDIA GeForce GTX 1650,1
+Axioo,Pongo 725,AMD Ryzen 5 5500U,16.0,256.0,Intel Iris Xe,1
+Apple,MacBook Air M2,Intel Core i7 Gen 11,4.0,512.0,NVIDIA GeForce GTX 1650,1
+Apple,MacBook Air M2,Intel Core i5 Gen 11,8.0,512.0,Intel Iris Xe,1
+HP,ProBook 440,Intel Core i5 Gen 12,16.0,512.0,Intel Iris Xe,1
+HP,ProBook 440,Intel Core i5 Gen 12,4.0,256.0,Integrated Graphics,1
+HP,ProBook 440,Intel Core i3 Gen 11,4.0,512.0,Intel Iris Xe,1
+HP,ProBook 440,Apple M2,16.0,256.0,NVIDIA GeForce GTX 1650,1
+HP,ProBook 440,Apple M2,8.0,512.0,Intel Iris Xe,1
+HP,ProBook 440,Apple M1,8.0,1000.0,NVIDIA GeForce GTX 1650,1
+HP,ProBook 440,AMD Ryzen 7 5700U,16.0,512.0,Intel Iris Xe,1
+HP,ProBook 440,AMD Ryzen 7 5700U,16.0,256.0,Integrated Graphics,1
+Axioo,MyBook Hype 5,Apple M1,16.0,512.0,NVIDIA GeForce MX450,1
+Axioo,MyBook Hype 5,Apple M1,16.0,256.0,Integrated Graphics,1
+Axioo,MyBook Hype 5,AMD Ryzen 7 5700U,16.0,512.0,Intel Iris Xe,1
+Axioo,MyBook Hype 5,AMD Ryzen 5 5500U,32.0,256.0,Intel Iris Xe,1
+Apple,MacBook Pro 13 2020,Intel Core i3 Gen 11,8.0,512.0,Intel Iris Xe,1
+Apple,MacBook Pro 13 2020,Apple M1,8.0,1000.0,Intel Iris Xe,1
+Apple,MacBook Air M2,AMD Ryzen 5 5500U,16.0,256.0,NVIDIA GeForce MX450,1
+Apple,MacBook Air M2,AMD Ryzen 3 5300U,8.0,512.0,Intel Iris Xe,1
+Apple,MacBook Air M2,AMD Ryzen 3 5300U,4.0,512.0,Intel Iris Xe,1
+Apple,MacBook Air M1,Intel Core i7 Gen 11,16.0,512.0,Integrated Graphics,1
+Apple,MacBook Air M1,Intel Core i7 Gen 11,8.0,1000.0,Integrated Graphics,1
+Apple,MacBook Air M1,Intel Core i5 Gen 12,8.0,512.0,NVIDIA GeForce MX450,1
+HP,Victus 15,Apple M1,8.0,512.0,Integrated Graphics,1
+HP,Victus 15,AMD Ryzen 7 5700U,16.0,512.0,Intel Iris Xe,1
+HP,Victus 15,AMD Ryzen 7 5700U,8.0,512.0,NVIDIA GeForce MX450,1
+HP,Victus 15,AMD Ryzen 7 5700U,8.0,256.0,NVIDIA GeForce GTX 1650,1
+HP,Victus 15,AMD Ryzen 3 5300U,8.0,128.0,NVIDIA GeForce MX450,1
+HP,ProBook 440,Intel Core i7 Gen 11,16.0,1000.0,NVIDIA GeForce MX450,1
+Apple,MacBook Pro 13 2020,AMD Ryzen 5 7530U,32.0,256.0,NVIDIA GeForce GTX 1650,1
+Apple,MacBook Pro 13 2020,AMD Ryzen 5 5500U,8.0,128.0,NVIDIA GeForce MX450,1
+Apple,MacBook Pro 13 2020,AMD Ryzen 3 5300U,16.0,1000.0,NVIDIA GeForce MX450,1
+Apple,MacBook Air M2,Intel Core i7 Gen 11,16.0,256.0,NVIDIA GeForce GTX 1650,1
+Apple,MacBook Air M1,Intel Core i3 Gen 11,16.0,1000.0,NVIDIA GeForce MX450,1
+Apple,MacBook Air M1,Intel Core i3 Gen 11,16.0,512.0,Intel Iris Xe,1
+Apple,MacBook Air M1,Intel Core i3 Gen 11,8.0,128.0,NVIDIA GeForce GTX 1650,1
+Apple,MacBook Air M1,Apple M1,4.0,256.0,NVIDIA GeForce GTX 1650,1
+Apple,MacBook Air M1,AMD Ryzen 7 5700U,16.0,1000.0,NVIDIA GeForce GTX 1650,1
+Apple,MacBook Air M1,AMD Ryzen 7 5700U,16.0,256.0,NVIDIA GeForce MX450,1
+Apple,MacBook Air M1,AMD Ryzen 7 5700U,8.0,256.0,NVIDIA GeForce MX450,1
+Huawei,MateBook D14,AMD Ryzen 3 5300U,4.0,512.0,Integrated Graphics,1
+HP,Victus 15,Intel Core i7 Gen 11,8.0,512.0,NVIDIA GeForce MX450,1
+HP,Victus 15,Intel Core i7 Gen 11,8.0,256.0,NVIDIA GeForce MX450,1
+HP,Victus 15,Intel Core i5 Gen 11,8.0,1000.0,NVIDIA GeForce GTX 1650,1
+HP,Victus 15,Intel Core i3 Gen 11,32.0,256.0,NVIDIA GeForce GTX 1650,1
+HP,Victus 15,Apple M1,16.0,512.0,NVIDIA GeForce GTX 1650,1
+Apple,MacBook Air M2,Apple M2,4.0,512.0,Intel Iris Xe,1
+Apple,MacBook Air M2,Apple M1,8.0,256.0,NVIDIA GeForce MX450,1
+Apple,MacBook Air M2,AMD Ryzen 7 5700U,8.0,512.0,Integrated Graphics,1
+Huawei,MateBook D14,Intel Core i3 Gen 11,8.0,256.0,Integrated Graphics,1
+Huawei,MateBook D14,Apple M2,16.0,1000.0,Intel Iris Xe,1
+Huawei,MateBook D14,Apple M2,4.0,512.0,Intel Iris Xe,1
+Huawei,MateBook D14,Apple M1,32.0,1000.0,Intel Iris Xe,1
+Huawei,MateBook D14,Apple M1,16.0,512.0,Integrated Graphics,1
+Huawei,MateBook D14,Apple M1,4.0,1000.0,NVIDIA GeForce MX450,1
+Huawei,MateBook D14,AMD Ryzen 7 5700U,16.0,1000.0,NVIDIA GeForce GTX 1650,1
+Huawei,MateBook D14,AMD Ryzen 5 7530U,16.0,512.0,NVIDIA GeForce MX450,1
+Huawei,MateBook D14,AMD Ryzen 5 7530U,8.0,512.0,NVIDIA GeForce GTX 1650,1
+Huawei,MateBook D14,AMD Ryzen 5 7530U,8.0,128.0,Intel Iris Xe,1
+Huawei,MateBook D14,AMD Ryzen 5 5500U,32.0,256.0,NVIDIA GeForce MX450,1
+Huawei,MateBook D14,AMD Ryzen 5 5500U,16.0,512.0,NVIDIA GeForce MX450,1
+Huawei,MateBook D14,AMD Ryzen 5 5500U,8.0,256.0,NVIDIA GeForce GTX 1650,1
+Huawei,MateBook D14,AMD Ryzen 3 5300U,32.0,512.0,Intel Iris Xe,1
+Huawei,MateBook D14,AMD Ryzen 3 5300U,32.0,512.0,Integrated Graphics,1
+Apple,MacBook Air M1,Intel Core i5 Gen 12,8.0,256.0,NVIDIA GeForce GTX 1650,1
+Apple,MacBook Air M1,AMD Ryzen 3 5300U,8.0,512.0,Integrated Graphics,1
+Apple,MacBook Air M1,AMD Ryzen 3 5300U,8.0,256.0,Integrated Graphics,1
+Apple,MacBook Air M1,AMD Ryzen 3 5300U,8.0,128.0,Integrated Graphics,1
+Acer,TravelMate P2,Intel Core i7 Gen 11,32.0,512.0,Intel Iris Xe,1
+Acer,TravelMate P2,Intel Core i7 Gen 11,16.0,512.0,NVIDIA GeForce MX450,1
+Acer,TravelMate P2,Intel Core i7 Gen 11,4.0,1000.0,NVIDIA GeForce MX450,1
+Acer,TravelMate P2,Intel Core i5 Gen 12,16.0,256.0,NVIDIA GeForce MX450,1
+Acer,TravelMate P2,Intel Core i5 Gen 12,8.0,1000.0,Integrated Graphics,1
+Acer,TravelMate P2,Intel Core i5 Gen 12,4.0,256.0,Integrated Graphics,1
+Acer,TravelMate P2,Intel Core i5 Gen 11,16.0,512.0,NVIDIA GeForce GTX 1650,1
+Acer,TravelMate P2,Intel Core i5 Gen 11,16.0,256.0,Integrated Graphics,1
+Huawei,MateBook D15,AMD Ryzen 3 5300U,8.0,256.0,Integrated Graphics,1
+Huawei,MateBook D15,AMD Ryzen 3 5300U,8.0,128.0,NVIDIA GeForce MX450,1
+Huawei,MateBook D14,Intel Core i7 Gen 11,8.0,256.0,Integrated Graphics,1
+Huawei,MateBook D14,Intel Core i5 Gen 12,8.0,512.0,Intel Iris Xe,1
+Huawei,MateBook D14,Intel Core i3 Gen 11,8.0,512.0,Intel Iris Xe,1
+Acer,Swift 3,Apple M2,16.0,512.0,NVIDIA GeForce MX450,1
+Huawei,MateBook D15,Apple M1,16.0,256.0,Intel Iris Xe,1
+Huawei,MateBook D15,Apple M1,16.0,128.0,NVIDIA GeForce GTX 1650,1
+Huawei,MateBook D15,Apple M1,16.0,128.0,Integrated Graphics,1
+Huawei,MateBook D15,AMD Ryzen 7 5700U,8.0,512.0,Intel Iris Xe,1
+Huawei,MateBook D15,AMD Ryzen 5 7530U,16.0,512.0,Intel Iris Xe,1
+Huawei,MateBook D15,AMD Ryzen 5 7530U,16.0,256.0,Intel Iris Xe,1
+Acer,TravelMate P2,Intel Core i3 Gen 11,32.0,256.0,NVIDIA GeForce MX450,1
+Acer,TravelMate P2,Intel Core i3 Gen 11,16.0,512.0,NVIDIA GeForce MX450,1
+Acer,TravelMate P2,Intel Core i3 Gen 11,8.0,512.0,NVIDIA GeForce GTX 1650,1
+Acer,TravelMate P2,Apple M2,16.0,512.0,NVIDIA GeForce GTX 1650,1
+Acer,TravelMate P2,Apple M2,16.0,512.0,Integrated Graphics,1
+Acer,TravelMate P2,Apple M1,16.0,512.0,Integrated Graphics,1
+Acer,TravelMate P2,AMD Ryzen 7 5700U,16.0,256.0,Intel Iris Xe,1
+Acer,TravelMate P2,AMD Ryzen 5 7530U,16.0,256.0,Intel Iris Xe,1
+Apple,MacBook Air M1,AMD Ryzen 5 5500U,8.0,512.0,Intel Iris Xe,1
+Acer,Swift 3,AMD Ryzen 5 5500U,8.0,256.0,NVIDIA GeForce MX450,1
+Acer,Swift 3,AMD Ryzen 3 5300U,32.0,512.0,NVIDIA GeForce GTX 1650,1
+Acer,Nitro 5,Intel Core i7 Gen 11,16.0,128.0,Intel Iris Xe,1
+Acer,Nitro 5,Intel Core i5 Gen 12,16.0,512.0,Integrated Graphics,1
+Huawei,MateBook D15,Intel Core i7 Gen 11,8.0,512.0,Intel Iris Xe,1
+Huawei,MateBook D15,Intel Core i7 Gen 11,4.0,256.0,Intel Iris Xe,1
+Huawei,MateBook D15,Apple M2,32.0,512.0,NVIDIA GeForce GTX 1650,1
+Huawei,MateBook D15,Apple M2,32.0,256.0,Integrated Graphics,1
+Huawei,MateBook D15,Apple M2,16.0,1000.0,NVIDIA GeForce MX450,1
+Huawei,MateBook D15,Apple M1,16.0,512.0,NVIDIA GeForce GTX 1650,1
+Acer,TravelMate P2,AMD Ryzen 5 5500U,16.0,256.0,NVIDIA GeForce GTX 1650,1
+Acer,TravelMate P2,AMD Ryzen 3 5300U,8.0,256.0,NVIDIA GeForce GTX 1650,1
+Acer,Swift 3,Intel Core i5 Gen 12,8.0,128.0,Integrated Graphics,1
+Acer,Swift 3,Intel Core i5 Gen 12,4.0,512.0,NVIDIA GeForce MX450,1
+Acer,Swift 3,Intel Core i3 Gen 11,16.0,128.0,Integrated Graphics,1
+Acer,Swift 3,Apple M2,32.0,256.0,Integrated Graphics,1
+Acer,Nitro 5,Apple M1,32.0,512.0,Intel Iris Xe,1
+Acer,Nitro 5,Apple M1,16.0,256.0,Intel Iris Xe,1
+Acer,Nitro 5,AMD Ryzen 5 7530U,32.0,512.0,Intel Iris Xe,1
+Acer,Nitro 5,AMD Ryzen 5 5500U,8.0,256.0,Integrated Graphics,1
+Acer,Aspire 5,Intel Core i7 Gen 11,4.0,256.0,NVIDIA GeForce GTX 1650,1
+Lenovo,IdeaPad Slim 3,Apple M1,8.0,1000.0,NVIDIA GeForce GTX 1650,1
+Lenovo,IdeaPad Slim 3,Apple M1,8.0,256.0,Integrated Graphics,1
+Lenovo,IdeaPad Slim 3,AMD Ryzen 7 5700U,16.0,512.0,Intel Iris Xe,1
+Lenovo,IdeaPad Slim 3,AMD Ryzen 5 5500U,16.0,512.0,NVIDIA GeForce GTX 1650,1
+Huawei,MateBook D15,Intel Core i7 Gen 11,8.0,512.0,NVIDIA GeForce MX450,1
+Acer,Swift 3,Apple M1,32.0,512.0,Integrated Graphics,1
+Acer,Swift 3,Apple M1,16.0,256.0,NVIDIA GeForce MX450,1
+Acer,Swift 3,Apple M1,8.0,256.0,Intel Iris Xe,1
+Acer,Swift 3,AMD Ryzen 7 5700U,8.0,256.0,NVIDIA GeForce GTX 1650,1
+Acer,Swift 3,AMD Ryzen 5 7530U,8.0,512.0,NVIDIA GeForce GTX 1650,1
+Acer,Swift 3,AMD Ryzen 5 7530U,8.0,256.0,Integrated Graphics,1
+Acer,Aspire 5,Apple M2,16.0,512.0,Intel Iris Xe,1
+Acer,Aspire 5,Apple M1,8.0,512.0,NVIDIA GeForce GTX 1650,1
+Acer,Aspire 5,Apple M1,4.0,1000.0,Intel Iris Xe,1
+Lenovo,ThinkBook 14,AMD Ryzen 3 5300U,4.0,128.0,Integrated Graphics,1
+Lenovo,IdeaPad Slim 3,Intel Core i7 Gen 11,8.0,256.0,NVIDIA GeForce GTX 1650,1
+Lenovo,IdeaPad Slim 3,Intel Core i5 Gen 12,8.0,512.0,NVIDIA GeForce GTX 1650,1
+Lenovo,IdeaPad Slim 3,Intel Core i5 Gen 12,8.0,128.0,Integrated Graphics,1
+Lenovo,IdeaPad Slim 3,Intel Core i5 Gen 11,32.0,128.0,NVIDIA GeForce GTX 1650,1
+Lenovo,IdeaPad Slim 3,Intel Core i5 Gen 11,16.0,256.0,Integrated Graphics,1
+Lenovo,IdeaPad Slim 3,Intel Core i5 Gen 11,8.0,512.0,NVIDIA GeForce MX450,1
+Lenovo,IdeaPad Slim 3,Intel Core i3 Gen 11,8.0,256.0,Integrated Graphics,1
+Lenovo,IdeaPad Slim 3,Apple M1,16.0,1000.0,NVIDIA GeForce GTX 1650,1
+Lenovo,IdeaPad Slim 3,Apple M1,16.0,512.0,Intel Iris Xe,1
+Acer,Nitro 5,Intel Core i5 Gen 11,16.0,512.0,NVIDIA GeForce MX450,1
+Acer,Nitro 5,Intel Core i5 Gen 11,4.0,1000.0,NVIDIA GeForce MX450,1
+Acer,Nitro 5,Apple M2,16.0,256.0,Intel Iris Xe,1
+ASUS,ZenBook 14,Intel Core i3 Gen 11,16.0,256.0,Integrated Graphics,1
+ASUS,ZenBook 14,Intel Core i3 Gen 11,8.0,512.0,NVIDIA GeForce GTX 1650,1
+Lenovo,ThinkBook 14,Apple M2,16.0,256.0,Intel Iris Xe,1
+Lenovo,ThinkBook 14,Apple M1,16.0,1000.0,Integrated Graphics,1
+Lenovo,ThinkBook 14,Apple M1,16.0,256.0,Integrated Graphics,1
+Lenovo,ThinkBook 14,AMD Ryzen 7 5700U,32.0,512.0,Integrated Graphics,1
+Lenovo,ThinkBook 14,AMD Ryzen 5 7530U,32.0,1000.0,NVIDIA GeForce MX450,1
+Lenovo,ThinkBook 14,AMD Ryzen 5 7530U,16.0,1000.0,NVIDIA GeForce GTX 1650,1
+Lenovo,ThinkBook 14,AMD Ryzen 5 7530U,16.0,512.0,Integrated Graphics,1
+Lenovo,ThinkBook 14,AMD Ryzen 5 7530U,16.0,256.0,NVIDIA GeForce GTX 1650,1
+Lenovo,ThinkBook 14,AMD Ryzen 5 5500U,8.0,512.0,NVIDIA GeForce GTX 1650,1
+Lenovo,ThinkBook 14,AMD Ryzen 3 5300U,16.0,1000.0,NVIDIA GeForce MX450,1
+Lenovo,ThinkBook 14,AMD Ryzen 3 5300U,16.0,512.0,NVIDIA GeForce MX450,1
+Acer,Aspire 5,Intel Core i5 Gen 11,16.0,1000.0,NVIDIA GeForce MX450,1
+Acer,Aspire 5,Intel Core i3 Gen 11,8.0,1000.0,Intel Iris Xe,1
+Acer,Aspire 5,Intel Core i3 Gen 11,4.0,256.0,Intel Iris Xe,1
+ASUS,ZenBook 14,AMD Ryzen 5 5500U,16.0,512.0,Integrated Graphics,1
+ASUS,ZenBook 14,AMD Ryzen 3 5300U,16.0,512.0,Integrated Graphics,1
+Lenovo,ThinkBook 14,Intel Core i7 Gen 11,16.0,256.0,Intel Iris Xe,1
+Lenovo,ThinkBook 14,Intel Core i7 Gen 11,16.0,256.0,Integrated Graphics,1
+Lenovo,ThinkBook 14,Intel Core i7 Gen 11,8.0,512.0,Intel Iris Xe,1
+Lenovo,ThinkBook 14,Intel Core i5 Gen 12,32.0,128.0,NVIDIA GeForce GTX 1650,1
+Lenovo,ThinkBook 14,Intel Core i5 Gen 12,16.0,1000.0,NVIDIA GeForce MX450,1
+Lenovo,ThinkBook 14,Intel Core i5 Gen 12,4.0,256.0,Integrated Graphics,1
+Lenovo,ThinkBook 14,Intel Core i5 Gen 11,16.0,512.0,NVIDIA GeForce MX450,1
+Lenovo,ThinkBook 14,Intel Core i5 Gen 11,16.0,512.0,Intel Iris Xe,1
+Lenovo,ThinkBook 14,Intel Core i3 Gen 11,16.0,256.0,Intel Iris Xe,1
+Acer,Aspire 5,AMD Ryzen 5 7530U,8.0,512.0,NVIDIA GeForce GTX 1650,1
+Acer,Aspire 5,AMD Ryzen 5 5500U,16.0,512.0,Integrated Graphics,1
+ASUS,ZenBook 14,Intel Core i5 Gen 12,16.0,128.0,Intel Iris Xe,1
+ASUS,ZenBook 14,Intel Core i5 Gen 12,4.0,512.0,NVIDIA GeForce GTX 1650,1
+ASUS,ZenBook 14,Intel Core i5 Gen 11,8.0,1000.0,Integrated Graphics,1
+ASUS,VivoBook 15,Intel Core i7 Gen 11,16.0,256.0,Intel Iris Xe,1
+ASUS,VivoBook 15,Intel Core i7 Gen 11,16.0,256.0,Integrated Graphics,1
+ASUS,VivoBook 15,Intel Core i5 Gen 12,16.0,128.0,Intel Iris Xe,1
+ASUS,VivoBook 15,Intel Core i3 Gen 11,16.0,512.0,Integrated Graphics,1
+ASUS,VivoBook 15,Intel Core i3 Gen 11,8.0,512.0,NVIDIA GeForce GTX 1650,1
+Lenovo,ThinkPad E14,Apple M2,16.0,512.0,NVIDIA GeForce GTX 1650,1
+Lenovo,ThinkPad E14,AMD Ryzen 7 5700U,4.0,256.0,Integrated Graphics,1
+Lenovo,ThinkPad E14,AMD Ryzen 5 7530U,8.0,512.0,NVIDIA GeForce GTX 1650,1
+Lenovo,ThinkPad E14,AMD Ryzen 5 5500U,16.0,512.0,NVIDIA GeForce GTX 1650,1
+Lenovo,ThinkPad E14,AMD Ryzen 5 5500U,16.0,256.0,Intel Iris Xe,1
+Lenovo,ThinkPad E14,AMD Ryzen 5 5500U,4.0,512.0,Integrated Graphics,1
+Lenovo,ThinkPad E14,AMD Ryzen 3 5300U,16.0,128.0,NVIDIA GeForce GTX 1650,1
+ASUS,ZenBook 14,Apple M1,32.0,1000.0,NVIDIA GeForce MX450,1
+ASUS,ZenBook 14,Apple M1,8.0,512.0,NVIDIA GeForce MX450,1
+ASUS,ZenBook 14,AMD Ryzen 7 5700U,8.0,512.0,Intel Iris Xe,1
+ASUS,ZenBook 14,AMD Ryzen 5 7530U,8.0,512.0,NVIDIA GeForce MX450,1
+ASUS,VivoBook 14,Intel Core i5 Gen 12,16.0,256.0,Intel Iris Xe,1
+ASUS,VivoBook 14,Intel Core i5 Gen 11,16.0,1000.0,Intel Iris Xe,1
+ASUS,VivoBook 14,Intel Core i5 Gen 11,16.0,512.0,Integrated Graphics,1
+Lenovo,ThinkPad T14,Apple M1,8.0,512.0,NVIDIA GeForce MX450,1
+Lenovo,ThinkPad T14,AMD Ryzen 7 5700U,4.0,1000.0,NVIDIA GeForce MX450,1
+Lenovo,ThinkPad T14,AMD Ryzen 5 5500U,16.0,512.0,Integrated Graphics,1
+Lenovo,ThinkPad T14,AMD Ryzen 5 5500U,8.0,512.0,NVIDIA GeForce GTX 1650,1
+Lenovo,ThinkPad T14,AMD Ryzen 3 5300U,8.0,512.0,NVIDIA GeForce MX450,1
+Lenovo,ThinkPad T14,AMD Ryzen 3 5300U,8.0,512.0,Intel Iris Xe,1
+Lenovo,ThinkPad E14,Intel Core i7 Gen 11,8.0,1000.0,Intel Iris Xe,1
+Lenovo,ThinkPad E14,Intel Core i5 Gen 11,16.0,512.0,NVIDIA GeForce GTX 1650,1
+ASUS,VivoBook 15,Apple M1,16.0,512.0,NVIDIA GeForce MX450,1
+ASUS,VivoBook 15,AMD Ryzen 5 5500U,16.0,512.0,Intel Iris Xe,1
+ASUS,VivoBook 15,AMD Ryzen 3 5300U,32.0,1000.0,Integrated Graphics,1
+ASUS,ZenBook 14,AMD Ryzen 3 5300U,8.0,256.0,NVIDIA GeForce GTX 1650,1
+ASUS,VivoBook 15,Intel Core i7 Gen 11,16.0,256.0,NVIDIA GeForce GTX 1650,1
+Lenovo,ThinkPad T14,Intel Core i7 Gen 11,16.0,512.0,Integrated Graphics,1
+Lenovo,ThinkPad T14,Intel Core i5 Gen 12,32.0,1000.0,Integrated Graphics,1
+Lenovo,ThinkPad T14,Intel Core i5 Gen 12,16.0,512.0,NVIDIA GeForce GTX 1650,1
+Lenovo,ThinkPad T14,Intel Core i5 Gen 11,32.0,512.0,NVIDIA GeForce GTX 1650,1
+Lenovo,ThinkPad T14,Intel Core i5 Gen 11,32.0,256.0,Intel Iris Xe,1
+Lenovo,ThinkPad T14,Intel Core i5 Gen 11,16.0,256.0,NVIDIA GeForce GTX 1650,1
+Lenovo,ThinkPad T14,Apple M2,16.0,256.0,NVIDIA GeForce MX450,1
+Lenovo,ThinkPad T14,Apple M2,4.0,128.0,Integrated Graphics,1
+Lenovo,ThinkPad T14,Apple M1,16.0,1000.0,NVIDIA GeForce MX450,1
+ASUS,VivoBook 15,AMD Ryzen 3 5300U,16.0,512.0,NVIDIA GeForce MX450,1
+ASUS,VivoBook 15,AMD Ryzen 3 5300U,16.0,512.0,Intel Iris Xe,1
+ASUS,VivoBook 15,AMD Ryzen 3 5300U,16.0,512.0,Integrated Graphics,1
+ASUS,VivoBook 15,AMD Ryzen 3 5300U,8.0,128.0,Intel Iris Xe,1
+ASUS,VivoBook 15,AMD Ryzen 3 5300U,4.0,1000.0,Intel Iris Xe,1
+ASUS,VivoBook 14,Intel Core i5 Gen 12,16.0,512.0,NVIDIA GeForce GTX 1650,1
+ASUS,VivoBook 14,Intel Core i5 Gen 12,16.0,512.0,Integrated Graphics,1
+ASUS,VivoBook 14,Intel Core i3 Gen 11,32.0,256.0,Intel Iris Xe,1
+ASUS,VivoBook 14,Intel Core i3 Gen 11,16.0,128.0,Integrated Graphics,1
+ASUS,VivoBook 14,Intel Core i3 Gen 11,4.0,256.0,NVIDIA GeForce GTX 1650,1
+ASUS,VivoBook 14,Apple M2,16.0,1000.0,NVIDIA GeForce GTX 1650,1
+ASUS,VivoBook 14,Apple M2,16.0,1000.0,Intel Iris Xe,1
+ASUS,VivoBook 14,Apple M2,16.0,512.0,Intel Iris Xe,1
+ASUS,VivoBook 14,Apple M1,16.0,128.0,Intel Iris Xe,1
+ASUS,VivoBook 14,Apple M1,8.0,512.0,Integrated Graphics,1
+ASUS,VivoBook 14,Apple M1,4.0,512.0,NVIDIA GeForce GTX 1650,1
+ASUS,VivoBook 14,AMD Ryzen 7 5700U,8.0,256.0,Integrated Graphics,1
+MSI,GF63 Thin,AMD Ryzen 5 7530U,32.0,1000.0,Integrated Graphics,1
+MSI,GF63 Thin,AMD Ryzen 5 7530U,16.0,1000.0,Integrated Graphics,1
+MSI,GF63 Thin,AMD Ryzen 5 7530U,16.0,512.0,NVIDIA GeForce MX450,1
+MSI,GF63 Thin,AMD Ryzen 5 5500U,16.0,256.0,Integrated Graphics,1
+Lenovo,ThinkPad T14,Intel Core i7 Gen 11,16.0,1000.0,Intel Iris Xe,1
+Lenovo,ThinkPad T14,Intel Core i7 Gen 11,16.0,512.0,NVIDIA GeForce GTX 1650,1
+MSI,Prestige 14,Intel Core i3 Gen 11,8.0,256.0,Intel Iris Xe,1
+MSI,Modern 14,Intel Core i5 Gen 12,16.0,1000.0,Intel Iris Xe,1
+MSI,Modern 14,Apple M2,16.0,512.0,NVIDIA GeForce MX450,1
+MSI,Modern 14,Apple M2,16.0,256.0,Integrated Graphics,1
+MSI,Modern 14,Apple M2,16.0,128.0,NVIDIA GeForce GTX 1650,1
+MSI,Modern 14,Apple M1,16.0,512.0,Intel Iris Xe,1
+MSI,Modern 14,AMD Ryzen 7 5700U,16.0,512.0,Integrated Graphics,1
+MSI,Modern 14,AMD Ryzen 7 5700U,8.0,256.0,NVIDIA GeForce MX450,1
+MSI,Modern 14,AMD Ryzen 5 5500U,16.0,512.0,Integrated Graphics,1
+MSI,Modern 14,AMD Ryzen 5 5500U,16.0,256.0,NVIDIA GeForce MX450,1
+MSI,Modern 14,AMD Ryzen 5 5500U,8.0,1000.0,NVIDIA GeForce GTX 1650,1
+ASUS,TUF Gaming F15,Intel Core i5 Gen 11,16.0,256.0,NVIDIA GeForce MX450,1
+ASUS,TUF Gaming F15,Intel Core i5 Gen 11,16.0,256.0,Integrated Graphics,1
+ASUS,TUF Gaming F15,Intel Core i5 Gen 11,8.0,256.0,Integrated Graphics,1
+ASUS,TUF Gaming F15,Intel Core i3 Gen 11,16.0,512.0,NVIDIA GeForce MX450,1
+ASUS,TUF Gaming F15,Intel Core i3 Gen 11,16.0,256.0,NVIDIA GeForce GTX 1650,1
+Dell,Latitude 5420,AMD Ryzen 5 5500U,16.0,256.0,Intel Iris Xe,1
+Dell,Inspiron 14,Intel Core i5 Gen 12,8.0,512.0,NVIDIA GeForce MX450,1
+Dell,Inspiron 14,Intel Core i5 Gen 11,16.0,128.0,Integrated Graphics,1
+Dell,Vostro 14,AMD Ryzen 7 5700U,16.0,512.0,Integrated Graphics,1
+Dell,Vostro 14,AMD Ryzen 7 5700U,8.0,256.0,NVIDIA GeForce GTX 1650,1
+Dell,Vostro 14,AMD Ryzen 5 7530U,32.0,1000.0,Integrated Graphics,1
+Dell,Vostro 14,AMD Ryzen 5 5500U,8.0,256.0,Intel Iris Xe,1
+Dell,Latitude 5420,Intel Core i5 Gen 12,16.0,512.0,Intel Iris Xe,1
+Dell,Latitude 5420,Intel Core i5 Gen 12,8.0,1000.0,Intel Iris Xe,1
+Dell,Latitude 5420,Intel Core i5 Gen 12,8.0,512.0,NVIDIA GeForce MX450,1
+Dell,Latitude 5420,Intel Core i5 Gen 11,8.0,512.0,NVIDIA GeForce GTX 1650,1
+Dell,Latitude 5420,Intel Core i3 Gen 11,8.0,512.0,Integrated Graphics,1
+ASUS,TUF Gaming F15,AMD Ryzen 3 5300U,8.0,512.0,Intel Iris Xe,1
+MSI,Prestige 14,Intel Core i5 Gen 12,16.0,512.0,NVIDIA GeForce GTX 1650,1
+MSI,Prestige 14,Intel Core i5 Gen 12,8.0,512.0,Intel Iris Xe,1
+MSI,Prestige 14,Intel Core i5 Gen 11,16.0,1000.0,Integrated Graphics,1

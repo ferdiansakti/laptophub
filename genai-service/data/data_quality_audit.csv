@@ -1,0 +1,14 @@
+metric,value
+inventory_rows_raw,1688
+inventory_rows_clean,1574
+transactions_rows_raw,2310
+transactions_rows_clean,2310
+inventory_missing_values,0
+transactions_missing_values,270
+inventory_duplicate_sku,0
+transactions_duplicate_id,0
+matched_transaction_rows,2264
+unmatched_transaction_rows,46
+completed_matched_transactions,1160
+brand_model_mismatches_corrected,0
+brand_model_needs_manual_review,0

@@ -1,0 +1,16 @@
+column,dtype,description,origin
+sku,string,ID unik produk,Sumber
+brand,string,Merek laptop,Sumber
+model,string,Nama model,Sumber
+processor,string,Nama prosesor,Sumber
+ram_gb,integer,Kapasitas RAM dalam GB,Sumber
+storage_gb,integer,Kapasitas penyimpanan dalam GB,Sumber
+storage_type,category,Jenis media penyimpanan,Sumber
+gpu,string,Grafis/GPU,Sumber
+screen_inches,float,Diagonal layar dalam inci,Sumber
+condition,category,Kondisi produk Baru/Bekas,Sumber
+price,integer,Harga jual rupiah per unit,Sumber
+stock,integer,Jumlah unit tercatat,Sumber
+available,boolean,True jika stok lebih dari nol,Turunan
+stock_status,category,Status stok: habis/menipis/tersedia,Turunan
+inventory_value_estimate,integer,Harga dikali stok; bukan nilai akuntansi,Turunan

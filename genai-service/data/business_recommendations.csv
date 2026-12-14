@@ -1,0 +1,7 @@
+analysis,finding,recommendation
+Distribusi stok berdasarkan merek,Lenovo memiliki total stok tertinggi (284 unit).,Pantau komposisi stok per merek dan bandingkan dengan permintaan/penjualan sebelum menentukan pengadaan.
+Statistik harga,"Rata-rata harga Rp3,914,752; median Rp3,850,000.","Gunakan statistik harga untuk memahami rentang dan segmentasi harga produk, bukan sebagai harga jual otomatis."
+Spesifikasi terlaris,"{'brand_inventory': 'Apple', 'model': 'MacBook Air M1', 'processor': 'Apple M2', 'ram_gb': '8.0', 'storage_gb': '128.0', 'gpu': 'NVIDIA GeForce GTX 1650'}","Pertimbangkan spesifikasi dengan unit penjualan tertinggi dalam evaluasi pengadaan, setelah memastikan periode transaksi representatif."
+Stok berdasarkan kondisi,"{'Used - Good': 765, 'Used - Fair': 404, 'Used - Excellent': 326, 'Refurbished': 200}",Pantau komposisi stok berdasarkan kondisi agar pengelola dapat melihat jenis persediaan yang tersedia.
+Merek dengan stok terendah,Apple memiliki total stok terendah (114 unit).,Evaluasi stok merek tersebut bersama data penjualan dan permintaan; stok rendah tidak otomatis berarti perlu restock.
+Hubungan RAM dengan harga,Pearson=0.477; Spearman=0.426.,Gunakan RAM sebagai salah satu atribut pembanding harga. Korelasi tidak membuktikan hubungan sebab-akibat.

@@ -1,0 +1,7 @@
+business_question,answer
+Merek apa yang paling banyak tersedia?,Lenovo — 284 unit
+Berapa rata-rata harga laptop?,"Rp3,914,752"
+Spesifikasi laptop apa yang paling banyak terjual?,"{'brand_inventory': 'Apple', 'model': 'MacBook Air M1', 'processor': 'Apple M2', 'ram_gb': '8.0', 'storage_gb': '128.0', 'gpu': 'NVIDIA GeForce GTX 1650'}"
+Berapa jumlah stok berdasarkan kondisi?,"{'Used - Good': 765, 'Used - Fair': 404, 'Used - Excellent': 326, 'Refurbished': 200}"
+Merek apa yang memiliki stok paling sedikit?,Apple — 114 unit
+Bagaimana hubungan RAM dengan harga?,Pearson=0.477; Spearman=0.426

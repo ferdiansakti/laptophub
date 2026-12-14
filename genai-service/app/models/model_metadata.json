@@ -1,0 +1,22 @@
+{
+    "model_name": "Linear Regression",
+    "target": "price",
+    "features": [
+        "brand",
+        "processor",
+        "ram_gb",
+        "storage_gb",
+        "storage_type",
+        "gpu",
+        "screen_inches",
+        "condition",
+        "category",
+        "target_usage",
+        "year"
+    ],
+    "metrics": {
+        "MAE": 265186.13752343616,
+        "RMSE": 327509.96369317145,
+        "R2": 0.8553999694144095
+    }
+}
