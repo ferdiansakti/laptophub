@@ -85,7 +85,7 @@ Pengembangan AI LaptopHub merupakan bagian dari MVP/prototipe platform pengelola
 - Generative AI menghasilkan draf konten dan jawaban berdasarkan input, konteks, serta konfigurasi penyedia model. Hasilnya tetap perlu ditinjau karena dapat mengandung kekeliruan.
 - Informasi stok dan katalog terkini harus mengacu pada basis data aplikasi, bukan pada asumsi atau konteks analitik statis.
 - Rekomendasi yang dihasilkan sistem merupakan dukungan informasi dan tidak menggantikan verifikasi maupun keputusan manusia.
-- Dataset analisis yang disertakan dalam proyek merupakan data demonstrasi/sintetis sebagaimana dijelaskan pada dokumentasi analisis; hasilnya tidak boleh dianggap mewakili seluruh kondisi bisnis retail laptop nyata.
+- Dataset analisis yang disertakan dalam proyek merupakan dataset inventaris dan transaksi dari tahun 2024 - Oktober 2026.
 
 ## 5. Hasil yang Diharapkan
 
@@ -112,7 +112,7 @@ Eksperimen Data Science menggunakan dua file dataset yang tersedia pada folder `
 | `inventory.csv` | 1.688 baris, 18 kolom | `sku`, `brand`, `model`, `processor`, `ram_gb`, `storage_gb`, `storage_type`, `gpu`, `screen_inches`, `condition`, `category`, `target_usage`, `price`, `stock`, `year` | Master inventaris dan atribut laptop; menjadi sumber utama eksperimen prediksi harga. |
 | `transactions.csv` | 2.310 baris, 13 kolom | `transaction_id`, `transaction_date`, `sku`, `brand`, `quantity_sold`, `unit_cost`, `unit_selling_price`, `discount_pct`, `payment_method`, `sales_channel`, `customer_city`, `transaction_status`, `salesperson` | Analisis transaksi dan penjualan; dihubungkan dengan inventaris menggunakan `sku`. |
 
-**Asal dan karakteristik data:** notebook menyatakan dataset yang digunakan merupakan dataset sintetis/demonstrasi. Data ini digunakan untuk menunjukkan alur data understanding, data cleaning, EDA, analisis bisnis, dan eksperimen Machine Learning. Dataset tersebut tidak boleh dianggap sebagai data operasional aktual CV. Mediasuja atau representasi seluruh pasar laptop.
+**Asal dan karakteristik data:** notebook menggunakan dataset inventaris dan transaksi dari tahun 2024 - Oktober 2026. Data ini digunakan untuk menunjukkan alur data understanding, data cleaning, EDA, analisis bisnis, dan eksperimen Machine Learning. 
 
 Hasil preprocessing yang tercatat pada notebook:
 

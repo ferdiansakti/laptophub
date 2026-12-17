@@ -98,7 +98,7 @@ Data inventaris mencakup atribut seperti SKU, merek, model, spesifikasi, kondisi
 
 ### Asal dan karakteristik dataset
 
-Dataset `inventory.csv` dan `transactions.csv` merupakan dataset demonstrasi/sintetis yang disediakan untuk pengembangan dan pengujian proyek LaptopHub. Dataset ini bukan data operasional aktual dan tidak boleh diperlakukan sebagai representasi statistik seluruh bisnis retail laptop atau pasar laptop.
+Dataset `inventory.csv` dan `transactions.csv` merupakan dataset inventaris dan transaksi tahun 2024 - 2026 yang disediakan untuk pengembangan dan pengujian proyek LaptopHub. Dataset ini bukan data operasional aktual dan tidak boleh diperlakukan sebagai representasi statistik seluruh bisnis retail laptop atau pasar laptop.
 
 | Dataset | Ukuran awal | Jumlah kolom | Grain/unit observasi | Kegunaan |
 |---|---:|---:|---|---|
@@ -120,7 +120,7 @@ Kolom pada `transactions.csv` meliputi `transaction_id`, `transaction_date`, `sk
 
 Integrasi transaksi dengan master inventaris melalui `sku` menghasilkan 2.264 record transaksi yang cocok dan 46 record yang tidak memiliki pasangan inventaris. Baris yang tidak cocok perlu tetap terlihat dalam audit kualitas data agar kehilangan relasi tidak tersembunyi.
 
-**Catatan sumber:** dokumentasi proyek yang tersedia mengidentifikasi dataset sebagai data demonstrasi/sintetis, tetapi tidak menetapkan sumber eksternal/publik tertentu. Karena itu, README ini tidak mengatribusikan dataset kepada Kaggle, portal pemerintah, atau penyedia eksternal lain tanpa bukti sumber yang dapat diverifikasi.
+**Catatan sumber:** dokumentasi proyek yang tersedia mengidentifikasi dataset inventaris dan transaksi dari tahun 2024 - Oktober 2026.
 
 ## Alur Pengerjaan
 
@@ -502,14 +502,12 @@ Notebook menyiapkan sejumlah file hasil pengolahan dan analisis untuk mendukung 
 Notebook analisis ini menggunakan `inventory.csv` dan `transactions.csv` sebagai input. Dokumentasi pengumpulan data perlu menyertakan informasi berikut pada notebook pengumpulan data atau README sumber dataset:
 
 1. Nama dan versi dataset yang digunakan.
-2. Asal dataset secara eksplisit (misalnya data sintetis internal/demo atau sumber eksternal beserta URL dan tanggal akses).
+2. Asal dataset secara eksplisit (misalnya data internal atau sumber eksternal beserta URL dan tanggal akses).
 3. Metode perolehan data dan rentang waktu/cakupan data, jika memang tersedia.
 4. Jumlah baris dan kolom pada setiap file sebelum preprocessing.
 5. Definisi unit observasi, primary key, dan kolom relasi (`sku`).
 6. Lisensi atau izin penggunaan, jika dataset berasal dari pihak ketiga.
-7. Batasan data, termasuk missing values, record transaksi yang tidak cocok, serta sifat sintetis/demonstrasi.
-
-**Penting:** README ini hanya menyatakan bahwa dataset proyek merupakan data demonstrasi/sintetis. Jika notebook pengumpulan data memiliki detail sumber, URL, metode, atau tanggal pengambilan yang belum dicantumkan di sini, salin informasi tersebut dari bukti notebook/sumber aslinya. Jangan menambahkan sumber eksternal atau tanggal pengumpulan berdasarkan asumsi.
+7. Batasan data, termasuk missing values, serta record transaksi yang tidak cocok.
 
 ## Cara Menjalankan Notebook
 
@@ -539,7 +537,7 @@ Notebook mengimpor modul scikit-learn untuk preprocessing, pipeline, pembagian d
 
 ### Batasan sumber dan karakteristik data
 
-1. Dataset yang digunakan merupakan data demonstrasi/sintetis, sehingga hasil analisis tidak dapat digeneralisasi sebagai kondisi aktual bisnis atau pasar laptop.
+1. Dataset yang digunakan merupakan data transaksi dan inventaris dari tahun 2024 - Oktober 2026, sehingga hasil analisis tidak dapat digeneralisasi sebagai kondisi aktual bisnis atau pasar laptop.
 2. Dataset inventaris merupakan snapshot; perubahan stok dan harga setelah dataset disiapkan tidak otomatis tercermin pada file CSV.
 3. Sebanyak 270 nilai kosong masih tercatat pada dataset transaksi setelah cleaning. Pengguna analisis harus memperhatikan kolom yang memiliki nilai kosong sebelum menghitung agregasi atau membuat kesimpulan.
 4. Terdapat 46 record transaksi yang tidak memiliki pasangan SKU pada master inventaris. Record tersebut tidak boleh diam-diam dianggap sebagai transaksi dengan spesifikasi produk yang diketahui.
