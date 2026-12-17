@@ -714,20 +714,3 @@ aplikasi.
 3.  **Lakukan pengujian integrasi setelah deployment.** Uji prediksi
     dengan atribut lengkap dan tidak lengkap. HTTP 200 saja belum
     menjamin model menghasilkan prediksi yang valid.
-
-Dokumen ini merupakan baseline operasional. Validasi seluruh path, port,
-route, nama service, dan environment variable terhadap source code yang
-benar-benar digunakan sebelum menjalankan perintah di production. '''
-with open('/tmp/laptophub_deploy.md', 'r', encoding='utf-8') as f: pass
-\# Convert the prepared Markdown through pypandoc as required for a
-standalone Markdown artifact. source = open('/tmp/laptophub_deploy.md',
-'r', encoding='utf-8').read() out =
-'/mnt/data/LaptopHub_Deployment_Guide_Ubuntu_26.04.md'
-pypandoc.convert_text(source, to='markdown', format='md',
-outputfile=out, extra_args=\['--standalone'\]) print(out) PY python3 -
-\<\<'PY' import pypandoc source = open('/tmp/laptophub_deploy.md', 'r',
-encoding='utf-8').read() out =
-'/mnt/data/LaptopHub_Deployment_Guide_Ubuntu_26.04.md'
-pypandoc.convert_text(source, to='markdown', format='md',
-outputfile=out, extra_args=\['--standalone'\]) print(out) PY ls -lh
-/mnt/data/LaptopHub_Deployment_Guide_Ubuntu_26.04.md
