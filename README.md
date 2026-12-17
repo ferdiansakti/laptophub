@@ -381,7 +381,7 @@ The notebook investigates:
 
 ### 9.3 Recorded Dataset and Findings
 
-The project analysis records 1,689 inventory rows with 18 columns and 2,310 transaction rows with 13 columns in the referenced analysis artifacts. Example reported findings include Lenovo as the highest-stock brand (284 units), Apple as the lowest-stock brand (114 units), and a mean inventory price of approximately Rp3,914,752 with a median of Rp3,850,000. These are dataset-specific findings and should be refreshed when the source data changes.
+The project analysis records 1,688 inventory rows with 18 columns and 2,310 transaction rows with 13 columns in the referenced analysis artifacts. Example reported findings include Lenovo as the highest-stock brand (284 units), Apple as the lowest-stock brand (114 units), and a mean inventory price of approximately Rp3,914,752 with a median of Rp3,850,000. These are dataset-specific findings and should be refreshed when the source data changes.
 
 The analysis also records a Pearson correlation of approximately 0.477 and Spearman correlation of approximately 0.426 between RAM capacity and price. Correlation indicates association in the analyzed data; it does not establish causation.
 
