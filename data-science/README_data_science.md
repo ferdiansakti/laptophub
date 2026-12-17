@@ -98,7 +98,7 @@ Data inventaris mencakup atribut seperti SKU, merek, model, spesifikasi, kondisi
 
 ### Asal dan karakteristik dataset
 
-Dataset `inventory.csv` dan `transactions.csv` merupakan dataset inventaris dan transaksi tahun 2024 - 2026 yang disediakan untuk pengembangan dan pengujian proyek LaptopHub. Dataset ini bukan data operasional aktual dan tidak boleh diperlakukan sebagai representasi statistik seluruh bisnis retail laptop atau pasar laptop.
+Dataset `inventory.csv` dan `transactions.csv` merupakan dataset inventaris dan transaksi tahun 2024 - Oktober 2026 yang disediakan untuk pengembangan dan pengujian proyek LaptopHub. Dataset ini bukan data operasional aktual dan tidak boleh diperlakukan sebagai representasi statistik seluruh bisnis retail laptop atau pasar laptop.
 
 | Dataset | Ukuran awal | Jumlah kolom | Grain/unit observasi | Kegunaan |
 |---|---:|---:|---|---|
