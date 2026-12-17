@@ -598,7 +598,7 @@ Notebook mengimpor modul scikit-learn untuk preprocessing, pipeline, pembagian d
 
 ### Batasan sumber dan karakteristik data
 
-1. Dataset yang digunakan merupakan data transaksi dan inventaris dari tahun 2024 - Oktober 2026, sehingga hasil analisis tidak dapat digeneralisasi sebagai kondisi aktual bisnis atau pasar laptop.
+1. Dataset yang digunakan merupakan data transaksi dan inventaris dari tahun 2024 - Oktober 2026.
 2. Dataset inventaris merupakan snapshot; perubahan stok dan harga setelah dataset disiapkan tidak otomatis tercermin pada file CSV.
 3. Sebanyak 270 nilai kosong masih tercatat pada dataset transaksi setelah cleaning. Pengguna analisis harus memperhatikan kolom yang memiliki nilai kosong sebelum menghitung agregasi atau membuat kesimpulan.
 4. Terdapat 46 record transaksi yang tidak memiliki pasangan SKU pada master inventaris. Record tersebut tidak boleh diam-diam dianggap sebagai transaksi dengan spesifikasi produk yang diketahui.
