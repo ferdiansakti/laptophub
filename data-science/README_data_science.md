@@ -159,7 +159,7 @@ Satu baris merepresentasikan satu record transaksi/penjualan.
 
 ### Asal dan karakteristik dataset
 
-Dataset `inventory.csv` dan `transactions.csv` merupakan dataset inventaris dan transaksi tahun 2024 - Oktober 2026 yang disediakan untuk pengembangan dan pengujian proyek LaptopHub. Dataset ini bukan data operasional aktual dan tidak boleh diperlakukan sebagai representasi statistik seluruh bisnis retail laptop atau pasar laptop.
+Dataset `inventory.csv` dan `transactions.csv` merupakan dataset inventaris dan transaksi tahun 2024 - Oktober 2026 yang disediakan untuk pengembangan dan pengujian proyek LaptopHub.
 
 | Dataset | Ukuran awal | Jumlah kolom | Grain/unit observasi | Kegunaan |
 |---|---:|---:|---|---|
@@ -494,7 +494,7 @@ Artefak yang digunakan oleh GenAI Service ditempatkan pada direktori `genai-serv
 
 ### 3. Kebutuhan data untuk integrasi GenAI
 
-GenAI dapat menggunakan dataset dan hasil agregasi sebagai **konteks analitik tambahan**, misalnya untuk menjawab pertanyaan mengenai distribusi stok, statistik harga, atau tren penjualan pada dataset demonstrasi. Untuk konteks produk, atribut yang relevan antara lain:
+GenAI dapat menggunakan dataset dan hasil agregasi sebagai **konteks analitik tambahan**, misalnya untuk menjawab pertanyaan mengenai distribusi stok, statistik harga, atau tren penjualan. Untuk konteks produk, atribut yang relevan antara lain:
 
 - Identitas: `sku`, `brand`, dan `model`.
 - Spesifikasi: `processor`, `ram_gb`, `storage_gb`, `storage_type`, `gpu`, dan `screen_inches`.
