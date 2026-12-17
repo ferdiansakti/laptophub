@@ -96,6 +96,67 @@ Notebook menggunakan dua sumber data:
 
 Data inventaris mencakup atribut seperti SKU, merek, model, spesifikasi, kondisi, harga, dan stok. Data transaksi digunakan untuk mengidentifikasi informasi penjualan dan menghubungkannya dengan master inventaris melalui SKU.
 
+### Data Dictionary: Deskripsi Kolom dan Tipe Data
+
+Bagian ini menjelaskan nama kolom, tipe data, dan makna setiap atribut pada dataset sumber. Tipe data mengacu pada representasi data pada file CSV yang digunakan dalam proyek. Kolom identifier seperti `sku` dan `transaction_id` diperlakukan sebagai **String**, bukan angka, karena berfungsi sebagai kode identitas dan bukan nilai untuk perhitungan matematis.
+
+#### A. `inventory.csv`
+
+Satu baris merepresentasikan satu record produk/SKU pada master inventaris.
+
+| No. | Nama Kolom | Tipe Data | Deskripsi |
+|---:|---|---|---|
+| 1 | `sku` | String | Kode unik untuk mengidentifikasi produk laptop pada master inventaris. |
+| 2 | `brand` | String | Merek atau produsen laptop. |
+| 3 | `model` | String | Nama model atau seri laptop. |
+| 4 | `processor` | String | Informasi merek dan seri prosesor yang digunakan laptop. |
+| 5 | `ram_gb` | Integer | Kapasitas RAM dalam satuan gigabyte (GB). |
+| 6 | `storage_gb` | Integer | Kapasitas media penyimpanan dalam satuan gigabyte (GB). |
+| 7 | `storage_type` | String | Jenis atau teknologi media penyimpanan, misalnya SSD atau NVMe SSD. |
+| 8 | `gpu` | String | Informasi unit pemrosesan grafis atau kartu grafis laptop. |
+| 9 | `screen_inches` | Float | Ukuran diagonal layar laptop dalam satuan inci. |
+| 10 | `condition` | String | Kondisi fisik atau status kondisi produk, misalnya Used - Good. |
+| 11 | `category` | String | Kategori produk laptop, misalnya Consumer atau Gaming. |
+| 12 | `target_usage` | String | Segmen atau tujuan penggunaan laptop, misalnya Student atau Design. |
+| 13 | `price` | Integer | Harga produk dalam Rupiah (IDR), disimpan sebagai nilai numerik tanpa simbol mata uang atau pemisah ribuan. |
+| 14 | `stock` | Integer | Jumlah unit produk yang tersedia pada catatan inventaris. |
+| 15 | `warranty` | String | Informasi masa atau ketentuan garansi produk. |
+| 16 | `year` | Integer | Tahun yang dicatat sebagai tahun produk pada dataset. |
+| 17 | `battery_health_pct` | Integer | Persentase kesehatan baterai, dengan satuan persen (%). |
+| 18 | `description` | String | Deskripsi tekstual produk yang merangkum informasi laptop. |
+
+#### B. `transactions.csv`
+
+Satu baris merepresentasikan satu record transaksi/penjualan.
+
+| No. | Nama Kolom | Tipe Data | Deskripsi |
+|---:|---|---|---|
+| 1 | `transaction_id` | String | Kode unik untuk mengidentifikasi setiap record transaksi. |
+| 2 | `transaction_date` | Date (direpresentasikan sebagai String pada CSV) | Tanggal transaksi dengan format `YYYY-MM-DD`. |
+| 3 | `sku` | String | Kode produk yang menjadi penghubung transaksi dengan master inventaris. |
+| 4 | `brand` | String | Merek laptop yang tercatat pada transaksi. |
+| 5 | `quantity_sold` | Integer | Jumlah unit produk yang tercatat terjual pada transaksi. |
+| 6 | `unit_cost` | Integer | Biaya perolehan atau modal per unit dalam Rupiah (IDR). |
+| 7 | `unit_selling_price` | Integer | Harga jual per unit dalam Rupiah (IDR). |
+| 8 | `discount_pct` | Float | Persentase diskon yang diterapkan pada transaksi (%). |
+| 9 | `payment_method` | String | Metode pembayaran yang digunakan pelanggan. |
+| 10 | `sales_channel` | String | Kanal penjualan tempat transaksi dilakukan, misalnya Offline atau Instagram. |
+| 11 | `customer_city` | String | Kota pelanggan yang tercatat pada transaksi. |
+| 12 | `transaction_status` | String | Status transaksi, misalnya Completed atau Pending. |
+| 13 | `salesperson` | String | Nama atau identitas petugas/penanggung jawab penjualan yang tercatat. |
+
+**Catatan tipe data dan interpretasi:**
+
+- `sku` dan `transaction_id` merupakan identifier. Keduanya harus dipertahankan sebagai String agar format kode tidak berubah dan tidak diperlakukan sebagai besaran numerik.
+- `transaction_date` berisi tanggal dalam format `YYYY-MM-DD`. Ketika diproses dengan pandas, kolom ini dapat dikonversi menjadi tipe `datetime` menggunakan `pd.to_datetime()`.
+- Kolom harga dan biaya (`price`, `unit_cost`, dan `unit_selling_price`) menggunakan nilai numerik dalam Rupiah (IDR). Jangan menyimpan simbol `Rp` atau pemisah ribuan di dalam nilai CSV.
+- Kolom kapasitas (`ram_gb`, `storage_gb`), stok (`stock`), jumlah terjual (`quantity_sold`), tahun (`year`), dan kesehatan baterai (`battery_health_pct`) merupakan nilai numerik. Satuan atau maknanya mengikuti deskripsi masing-masing kolom.
+- `screen_inches` dan `discount_pct` menggunakan tipe Float karena dapat memiliki nilai pecahan.
+- Kolom bertipe String berisi kategori atau teks. Nilai kategorinya mengikuti isi dataset dan tidak boleh diasumsikan hanya terbatas pada contoh yang ditampilkan.
+- Tipe data pada tabel ini menjelaskan tipe yang diharapkan untuk pertukaran data. Jika proses cleaning atau ekspor mengubah tipe kolom, perubahan tersebut perlu didokumentasikan dan diselaraskan dengan konsumen dataset.
+
+---
+
 ### Asal dan karakteristik dataset
 
 Dataset `inventory.csv` dan `transactions.csv` merupakan dataset inventaris dan transaksi tahun 2024 - Oktober 2026 yang disediakan untuk pengembangan dan pengujian proyek LaptopHub. Dataset ini bukan data operasional aktual dan tidak boleh diperlakukan sebagai representasi statistik seluruh bisnis retail laptop atau pasar laptop.
