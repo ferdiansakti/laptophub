@@ -40,6 +40,38 @@ Melalui notebook ini, data inventaris dan transaksi diolah untuk menghasilkan da
 
 Eksperimen Machine Learning merupakan **analisis pendukung**. Fokus utama notebook tetap pada pengolahan data dan jawaban atas pertanyaan bisnis yang ditetapkan dalam proyek.
 
+## Business Understanding
+
+### Latar Belakang dan Permasalahan Bisnis
+
+Pengelolaan inventaris laptop membutuhkan data produk dan transaksi yang konsisten agar tim operasional dapat memantau ketersediaan barang, memahami karakteristik produk, mengidentifikasi spesifikasi yang diminati, serta memperoleh gambaran harga. Jika data inventaris dan transaksi dianalisis secara terpisah atau tidak memiliki kunci penghubung yang konsisten, proses penyusunan insight bisnis dan pemanfaatan data oleh aplikasi menjadi kurang efektif.
+
+LaptopHub menggunakan data inventaris sebagai representasi katalog dan persediaan produk, sedangkan data transaksi digunakan untuk memahami aktivitas penjualan. Analisis Data Science dilakukan untuk mengubah kedua sumber tersebut menjadi informasi yang lebih terstruktur dan dapat dimanfaatkan oleh Dashboard Business Intelligence serta layanan GenAI.
+
+### Tujuan Bisnis
+
+1. Mengetahui merek dengan jumlah stok tertinggi dan terendah sebagai bahan pemantauan komposisi inventaris.
+2. Memahami distribusi dan ringkasan harga laptop untuk memberikan gambaran rentang harga produk.
+3. Mengidentifikasi kombinasi spesifikasi yang memiliki unit penjualan terbanyak berdasarkan transaksi yang dapat dipasangkan dengan data inventaris.
+4. Memahami komposisi stok berdasarkan kondisi laptop.
+5. Mengukur hubungan antara kapasitas RAM dan harga sebagai salah satu insight eksploratif.
+6. Menyediakan dataset bersih dan ringkasan analitik dengan struktur yang dapat digunakan oleh tim Full-stack dan GenAI.
+
+### Pertanyaan Bisnis dan Pemanfaatannya
+
+| No. | Pertanyaan bisnis | Data utama | Pemanfaatan hasil |
+|---|---|---|---|
+| 1 | Merek laptop apa yang memiliki total stok terbanyak? | `inventory.csv` (`brand`, `stock`) | Memantau konsentrasi persediaan berdasarkan merek. |
+| 2 | Bagaimana gambaran statistik harga laptop? | `inventory.csv` (`price`) | Memahami rentang, pusat, dan variasi harga produk. |
+| 3 | Spesifikasi laptop apa yang memiliki unit penjualan terbanyak? | `transactions.csv` yang dipasangkan dengan `inventory.csv` melalui `sku` | Mengidentifikasi kombinasi spesifikasi dengan penjualan tertinggi pada data yang cocok. |
+| 4 | Bagaimana distribusi jumlah stok berdasarkan kondisi laptop? | `inventory.csv` (`condition`, `stock`) | Memantau komposisi stok berdasarkan kondisi produk. |
+| 5 | Merek laptop apa yang memiliki total stok paling sedikit? | `inventory.csv` (`brand`, `stock`) | Mengidentifikasi merek dengan persediaan relatif rendah. |
+| 6 | Bagaimana hubungan kapasitas RAM dengan harga laptop? | `inventory.csv` (`ram_gb`, `price`) | Menyediakan insight korelasional untuk eksplorasi harga. |
+
+**Batas interpretasi:** hasil EDA dan korelasi bersifat deskriptif/asosiatif. Temuan tersebut tidak dengan sendirinya membuktikan hubungan sebab-akibat atau menjamin pola yang sama pada seluruh pasar laptop.
+
+---
+
 ## Tujuan Analisis
 
 Notebook menjawab enam pertanyaan bisnis berikut:
@@ -64,7 +96,31 @@ Notebook menggunakan dua sumber data:
 
 Data inventaris mencakup atribut seperti SKU, merek, model, spesifikasi, kondisi, harga, dan stok. Data transaksi digunakan untuk mengidentifikasi informasi penjualan dan menghubungkannya dengan master inventaris melalui SKU.
 
-**Catatan:** nama kolom dan ketersediaan atribut mengikuti file dataset yang digunakan pada notebook. Pastikan file yang diunggah memiliki struktur yang sesuai sebelum menjalankan seluruh cell.
+### Asal dan karakteristik dataset
+
+Dataset `inventory.csv` dan `transactions.csv` merupakan dataset demonstrasi/sintetis yang disediakan untuk pengembangan dan pengujian proyek LaptopHub. Dataset ini bukan data operasional aktual dan tidak boleh diperlakukan sebagai representasi statistik seluruh bisnis retail laptop atau pasar laptop.
+
+| Dataset | Ukuran awal | Jumlah kolom | Grain/unit observasi | Kegunaan |
+|---|---:|---:|---|---|
+| `inventory.csv` | 1.688 baris | 18 kolom | Satu baris merepresentasikan satu record produk/SKU pada master inventaris. | Analisis stok, harga, kondisi, spesifikasi, dan eksperimen prediksi harga. |
+| `transactions.csv` | 2.310 baris | 13 kolom | Satu baris merepresentasikan satu record transaksi/penjualan. | Analisis unit terjual dan karakteristik transaksi. |
+
+Kolom penting pada `inventory.csv` meliputi `sku`, `brand`, `model`, `processor`, `ram_gb`, `storage_gb`, `storage_type`, `gpu`, `screen_inches`, `condition`, `category`, `target_usage`, `price`, `stock`, dan `year`. Dataset memiliki 18 kolom; gunakan header pada file CSV aktual sebagai acuan untuk seluruh kolom, termasuk atribut tambahan.
+
+Kolom pada `transactions.csv` meliputi `transaction_id`, `transaction_date`, `sku`, `brand`, `payment_method`, `sales_channel`, `customer_city`, `transaction_status`, `salesperson`, `unit_cost`, `unit_selling_price`, `quantity_sold`, dan `discount_pct`.
+
+### Ringkasan hasil pemeriksaan kualitas data
+
+| Pemeriksaan | Inventory | Transactions |
+|---|---:|---:|
+| Baris awal | 1.688 | 2.310 |
+| Baris setelah cleaning | 1.574 | 2.310 |
+| Missing values setelah cleaning | 0 | 270 |
+| Duplikasi kunci setelah cleaning | 0 SKU | 0 `transaction_id` |
+
+Integrasi transaksi dengan master inventaris melalui `sku` menghasilkan 2.264 record transaksi yang cocok dan 46 record yang tidak memiliki pasangan inventaris. Baris yang tidak cocok perlu tetap terlihat dalam audit kualitas data agar kehilangan relasi tidak tersembunyi.
+
+**Catatan sumber:** dokumentasi proyek yang tersedia mengidentifikasi dataset sebagai data demonstrasi/sintetis, tetapi tidak menetapkan sumber eksternal/publik tertentu. Karena itu, README ini tidak mengatribusikan dataset kepada Kaggle, portal pemerintah, atau penyedia eksternal lain tanpa bukti sumber yang dapat diverifikasi.
 
 ## Alur Pengerjaan
 
@@ -338,6 +394,88 @@ Bagian ini merangkum hasil EDA yang tercatat pada notebook.
 
 Korelasi positif antara RAM dan harga menunjukkan kecenderungan hubungan searah pada dataset. Korelasi tidak membuktikan bahwa peningkatan RAM secara langsung menyebabkan kenaikan harga; faktor lain seperti merek, prosesor, penyimpanan, kondisi, dan tahun juga dapat berhubungan dengan harga.
 
+## Kontrak Dataset dan Integrasi dengan Tim Full-stack / GenAI
+
+Bagian ini mendefinisikan format pertukaran data yang perlu disepakati lintas tim. Dataset hasil pengolahan tidak menggantikan database aplikasi sebagai sumber data operasional terkini.
+
+### 1. Artefak dataset dan peruntukannya
+
+| Artefak | Format | Konsumen | Tujuan |
+|---|---|---|---|
+| `inventory_clean.csv` | CSV UTF-8 | Full-stack, GenAI | Master atribut produk hasil cleaning untuk analisis dan konteks produk. |
+| `transactions_clean.csv` | CSV UTF-8 | Data Science, GenAI | Data transaksi yang telah dinormalisasi untuk konteks analitik. |
+| `business_summary.csv` | CSV UTF-8 | Full-stack, GenAI | Ringkasan jawaban pertanyaan bisnis. |
+| `business_recommendations.csv` | CSV UTF-8 | Full-stack, GenAI | Temuan dan rekomendasi berbasis hasil analisis. |
+| `brand_stock_distribution.csv` | CSV UTF-8 | Full-stack, GenAI | Agregasi stok per merek. |
+| `stock_by_condition.csv` | CSV UTF-8 | Full-stack, GenAI | Agregasi stok berdasarkan kondisi. |
+| `price_descriptive_statistics.csv` | CSV UTF-8 | Full-stack, GenAI | Statistik deskriptif harga. |
+| `most_sold_specifications.csv` | CSV UTF-8 | Full-stack, GenAI | Ringkasan kombinasi spesifikasi yang terjual. |
+| `correlation_matrix.csv` | CSV UTF-8 | Data Science, GenAI | Konteks hubungan antarfitur numerik. |
+| `data_quality_audit.csv` | CSV UTF-8 | Data Science, Full-stack | Hasil audit kualitas data. |
+| `brand_model_audit.csv` | CSV UTF-8 | Data Science, Full-stack | Hasil pemeriksaan konsistensi merek dan model. |
+
+Artefak yang digunakan oleh GenAI Service ditempatkan pada direktori `genai-service/data/` sesuai konfigurasi layanan. Nama file dan lokasi aktual harus dijaga konsisten antara proses ekspor Data Science dan `DataContextService`.
+
+### 2. Aturan format dan tipe data
+
+| Elemen | Kontrak yang disepakati |
+|---|---|
+| File | CSV dengan encoding UTF-8 dan header kolom pada baris pertama. |
+| Delimiter | Koma (`,`), kecuali konfigurasi pembaca secara eksplisit menyatakan lain. |
+| Nama kolom | Menggunakan nama kolom kanonis dalam `snake_case`, misalnya `ram_gb` dan `unit_selling_price`. |
+| `sku` | Identifier produk untuk menghubungkan inventaris dan transaksi; diperlakukan sebagai string agar format identifier tidak berubah. |
+| `transaction_id` | Identifier transaksi; diperlakukan sebagai string. |
+| `price`, `unit_cost`, `unit_selling_price` | Nilai numerik dalam Rupiah (IDR), bukan teks berformat mata uang. |
+| `stock`, `quantity_sold`, `ram_gb`, `storage_gb` | Nilai numerik; jumlah unit dan kapasitas harus mengikuti satuan pada nama kolom. |
+| `transaction_date` | Tanggal transaksi; gunakan format tanggal yang konsisten dan terdokumentasi saat ekspor. |
+| Nilai kosong | Jangan mengubah nilai kosong menjadi teks `"0"` atau `"None"` tanpa aturan bisnis. Pertahankan missing value dan dokumentasikan strategi penanganannya. |
+| Relasi | Pemasangan transaksi ke inventaris dilakukan menggunakan `sku`; record yang tidak cocok dicatat dalam audit. |
+
+### 3. Kebutuhan data untuk integrasi GenAI
+
+GenAI dapat menggunakan dataset dan hasil agregasi sebagai **konteks analitik tambahan**, misalnya untuk menjawab pertanyaan mengenai distribusi stok, statistik harga, atau tren penjualan pada dataset demonstrasi. Untuk konteks produk, atribut yang relevan antara lain:
+
+- Identitas: `sku`, `brand`, dan `model`.
+- Spesifikasi: `processor`, `ram_gb`, `storage_gb`, `storage_type`, `gpu`, dan `screen_inches`.
+- Informasi produk: `condition`, `category`, `target_usage`, dan `year`.
+- Informasi komersial: `price` dan `stock`.
+
+Untuk fitur generator deskripsi, request produk harus tetap mengikuti skema API GenAI yang didefinisikan pada layanan, bukan mengirim seluruh tabel transaksi. Contoh bentuk payload ringkas:
+
+```json
+{
+  "product": {
+    "brand": "Lenovo",
+    "model": "ThinkPad E14 Gen 5",
+    "processor": "Intel Core i5-1335U",
+    "ram_gb": 16,
+    "storage_gb": 512,
+    "storage_type": "SSD NVMe",
+    "gpu": "Intel Iris Xe Graphics",
+    "screen_inches": 14,
+    "condition": "Baru",
+    "price": 12500000,
+    "stock": 15
+  },
+  "provider": "openai",
+  "language": "id",
+  "tone": "professional"
+}
+```
+
+Payload tersebut merupakan contoh kontrak request generator deskripsi. Nilai produk harus berasal dari record produk yang valid pada aplikasi, bukan dianggap sebagai data aktual hanya karena tercantum dalam contoh.
+
+### 4. Pembagian sumber kebenaran data
+
+- **Database aplikasi Full-stack (MariaDB/MySQL):** sumber kebenaran untuk katalog, harga, dan stok operasional terkini.
+- **CSV hasil pengolahan Data Science:** snapshot untuk EDA, agregasi, eksperimen, dan konteks analitik GenAI.
+- **Artefak model Machine Learning:** digunakan khusus untuk prediksi harga sesuai fitur dan preprocessing yang telah ditetapkan.
+- **GenAI:** menggunakan input produk dan konteks yang disediakan layanan; output generatif merupakan draf/informasi bantu dan tetap perlu diverifikasi.
+
+Sebelum integrasi atau pembaruan dataset, tim perlu menyepakati versi file, nama kolom, tipe data, satuan, aturan nilai kosong, waktu pembaruan, serta penanggung jawab ekspor. Perubahan skema harus dikomunikasikan kepada tim Full-stack dan GenAI agar parser dan layanan tidak mengalami ketidaksesuaian.
+
+---
+
 ## Artefak Keluaran
 
 Notebook menyiapkan sejumlah file hasil pengolahan dan analisis untuk mendukung integrasi dengan anggota tim Full-Stack dan Gen AI.
@@ -357,7 +495,21 @@ Notebook menyiapkan sejumlah file hasil pengolahan dan analisis untuk mendukung 
 | `data_quality_audit.csv` | Ringkasan pemeriksaan kualitas data. |
 | `brand_model_audit.csv` | Ringkasan validasi hubungan merek dan model. |
 
-**Petunjuk integrasi:** file bersih dan hasil agregasi dapat digunakan sebagai sumber prototipe dashboard atau diimpor ke database. Anggota Gen AI dapat menggunakan `inventory_clean.csv` sebagai konteks atribut produk yang tersedia. Pastikan skema dan versi file disepakati sebelum integrasi.
+**Petunjuk integrasi:** file bersih dan hasil agregasi dapat digunakan sebagai sumber prototipe dashboard atau konteks analitik GenAI. `inventory_clean.csv` bukan pengganti database aplikasi untuk informasi stok terkini. Gunakan kontrak dataset pada bagian *Kontrak Dataset dan Integrasi dengan Tim Full-stack / GenAI* sebagai acuan nama file, format, tipe data, relasi SKU, dan aturan pembaruan.
+
+## Dokumentasi Notebook Pengumpulan Data
+
+Notebook analisis ini menggunakan `inventory.csv` dan `transactions.csv` sebagai input. Dokumentasi pengumpulan data perlu menyertakan informasi berikut pada notebook pengumpulan data atau README sumber dataset:
+
+1. Nama dan versi dataset yang digunakan.
+2. Asal dataset secara eksplisit (misalnya data sintetis internal/demo atau sumber eksternal beserta URL dan tanggal akses).
+3. Metode perolehan data dan rentang waktu/cakupan data, jika memang tersedia.
+4. Jumlah baris dan kolom pada setiap file sebelum preprocessing.
+5. Definisi unit observasi, primary key, dan kolom relasi (`sku`).
+6. Lisensi atau izin penggunaan, jika dataset berasal dari pihak ketiga.
+7. Batasan data, termasuk missing values, record transaksi yang tidak cocok, serta sifat sintetis/demonstrasi.
+
+**Penting:** README ini hanya menyatakan bahwa dataset proyek merupakan data demonstrasi/sintetis. Jika notebook pengumpulan data memiliki detail sumber, URL, metode, atau tanggal pengambilan yang belum dicantumkan di sini, salin informasi tersebut dari bukti notebook/sumber aslinya. Jangan menambahkan sumber eksternal atau tanggal pengumpulan berdasarkan asumsi.
 
 ## Cara Menjalankan Notebook
 
@@ -384,6 +536,16 @@ Notebook menggunakan pustaka Python berikut:
 Notebook mengimpor modul scikit-learn untuk preprocessing, pipeline, pembagian data, algoritma regresi, dan metrik evaluasi.
 
 ## Batasan dan Pengembangan Lanjutan
+
+### Batasan sumber dan karakteristik data
+
+1. Dataset yang digunakan merupakan data demonstrasi/sintetis, sehingga hasil analisis tidak dapat digeneralisasi sebagai kondisi aktual bisnis atau pasar laptop.
+2. Dataset inventaris merupakan snapshot; perubahan stok dan harga setelah dataset disiapkan tidak otomatis tercermin pada file CSV.
+3. Sebanyak 270 nilai kosong masih tercatat pada dataset transaksi setelah cleaning. Pengguna analisis harus memperhatikan kolom yang memiliki nilai kosong sebelum menghitung agregasi atau membuat kesimpulan.
+4. Terdapat 46 record transaksi yang tidak memiliki pasangan SKU pada master inventaris. Record tersebut tidak boleh diam-diam dianggap sebagai transaksi dengan spesifikasi produk yang diketahui.
+5. Kualitas dan konsistensi hasil integrasi bergantung pada keseragaman identifier `sku`, format tanggal, satuan harga, serta definisi status transaksi.
+6. Konteks CSV yang digunakan GenAI bersifat analitik dan dapat tertinggal dari database aplikasi. Pertanyaan tentang stok atau katalog terkini harus merujuk ke database aplikasi.
+
 
 Hasil eksperimen perlu dipahami dengan memperhatikan beberapa batasan berikut:
 
